@@ -58,8 +58,8 @@ margin: 0 0 !important;
 
 
 /* floating table of contents (wide screens) */
-@media (min-width: 1100px) {
-  body { display: grid; grid-template-columns: 210px minmax(0, 960px); justify-content: center; column-gap: 1.75rem; }
+@media (min-width: 900px) {
+  body { display: grid; grid-template-columns: 210px minmax(0, 960px); justify-content: center; column-gap: 1.75rem; padding: 0 1.25rem; }
   main { margin: 0; max-width: none; padding-left: 0; }
   #toc { position: sticky; top: 1.25rem; align-self: start; max-height: calc(100vh - 2.5rem); overflow-y: auto; margin-top: 2rem; font-size: 0.875rem; padding: .6rem .75rem; }
 }
@@ -77,6 +77,11 @@ margin: 0 0 !important;
 .tab-bar button:focus-visible { outline: 2px solid #2a4d7a; outline-offset: 2px; }
 .tabset > .section.level2 > h2 { display: none; }
 .tabset > .section.level2[hidden] { display: none; }
+img[hidden] { display: none; }
+.subtab-bar { display: flex; flex-wrap: wrap; gap: .4rem; margin: 1rem 0 .25rem; }
+.subtab-bar button { font: inherit; font-size: 0.9rem; padding: .3rem .8rem; border: 1px solid #d0d7de; border-radius: 999px; background: #fff; color: #2a4d7a; cursor: pointer; }
+.subtab-bar button[aria-selected="true"] { background: #2a4d7a; border-color: #2a4d7a; color: #fff; }
+.subtab-bar button:focus-visible { outline: 2px solid #2a4d7a; outline-offset: 2px; }
 </style>
 </head>
 <body>
@@ -2187,6 +2192,28 @@ between groups after multiple comparison correction (*** p &lt; 0.001,
     set.querySelectorAll(':scope > .section.level2').forEach(function (p) { p.hidden = p.id !== id; });
     set.querySelectorAll(':scope > .tab-bar button').forEach(function (b) { b.setAttribute('aria-selected', b.dataset.target === id ? 'true' : 'false'); });
   }
+  // Sub-tabs: panes that hold several images get one button per image.
+  var SUBTAB_LABELS = { a: 'Access early in the pandemic', b: 'Reliable information early in the pandemic', c: 'Seeking information today' };
+  document.querySelectorAll('.tabset > .section.level2').forEach(function (pane) {
+    var imgs = pane.querySelectorAll('img[src*="source_use_"]');
+    if (imgs.length < 2) return;
+    var bar = document.createElement('div');
+    bar.className = 'subtab-bar'; bar.setAttribute('role', 'tablist');
+    imgs.forEach(function (img, i) {
+      var key = (img.getAttribute('src').match(/_([abc])\.png$/) || [])[1];
+      var b = document.createElement('button');
+      b.textContent = SUBTAB_LABELS[key] || ('Plot ' + (i + 1));
+      b.setAttribute('role', 'tab');
+      b.addEventListener('click', function () { pick(i); });
+      bar.appendChild(b);
+    });
+    imgs[0].parentNode.parentNode.insertBefore(bar, imgs[0].parentNode);
+    function pick(k) {
+      imgs.forEach(function (img, i) { img.hidden = i !== k; });
+      bar.querySelectorAll('button').forEach(function (b, i) { b.setAttribute('aria-selected', i === k ? 'true' : 'false'); });
+    }
+    pick(0);
+  });
   // Table-of-contents links to a tab open that tab.
   function openFromHash() {
     var el = document.getElementById(decodeURIComponent(location.hash.slice(1)));
@@ -2199,7 +2226,7 @@ between groups after multiple comparison correction (*** p &lt; 0.001,
   openFromHash();
   // On narrow screens, show the contents under the title instead of above it.
   var toc = document.getElementById('toc'), main = document.querySelector('main'), date = main.querySelector('.date');
-  var wide = window.matchMedia('(min-width: 1100px)');
+  var wide = window.matchMedia('(min-width: 900px)');
   function placeToc() {
     if (wide.matches) { document.body.insertBefore(toc, main); }
     else if (date) { date.after(toc); }
