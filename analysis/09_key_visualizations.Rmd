@@ -1,5 +1,5 @@
 ---
-title: "Results Compilation"
+title: "Exploratory Analysis of Information Sources and Care Practice Adoption During COVID-19"
 date: "2024-08-16"
 output:
   html_document:
@@ -42,7 +42,8 @@ source(file.path("analysis", "04_table_one.R"))
 ```
 
 ```{r echo = FALSE}
-table_one
+# larger type for the web page; the Word export keeps 8 pt
+flextable::fontsize(table_one, size = 11, part = "body")
 ```
 
 # Distributions of Information Source Use and Quality  {.tabset}
@@ -150,7 +151,7 @@ adoption_table_pretty %>%
   ) %>%
   opt_row_striping() %>%
   tab_options(
-    table.font.size = px(12)
+    table.font.size = px(14)
   )
 
 ```
@@ -188,7 +189,7 @@ source(file.path("analysis", "07_logistic_models.R"))
 ```{r echo = FALSE}
 present_or_gt(ppe_or_data, "Adjusted Odds Ratios (all)") %>%
   tab_options(
-    table.font.size = px(12)
+    table.font.size = px(14)
   )
 
 ```
@@ -198,7 +199,7 @@ present_or_gt(ppe_or_data, "Adjusted Odds Ratios (all)") %>%
 ```{r echo = FALSE}
 present_or_gt(hfo_or_data, "Adjusted Odds Ratios (all)") %>%
   tab_options(
-    table.font.size = px(12)
+    table.font.size = px(14)
   )
 ```
 
@@ -207,7 +208,7 @@ present_or_gt(hfo_or_data, "Adjusted Odds Ratios (all)") %>%
 ```{r echo = FALSE}
 present_or_gt(iv_or_data, "Adjusted Odds Ratios (all)") %>%
   tab_options(
-    table.font.size = px(12)
+    table.font.size = px(14)
   )
 ```
 

@@ -2,19 +2,12 @@
 
 ## Overview
 
-During the early COVID-19 pandemic, emergency clinicians had to make high-stakes care decisions with limited and rapidly changing evidence. This project examines where clinicians turned for information during that period and how different information sources were associated with the adoption of emerging care practices. The analysis focuses on how clinicians’ information environments shaped adoption of practices before strong clinical evidence was available.
+During the early COVID-19 pandemic, emergency clinicians had to make high-stakes care decisions with limited and rapidly changing evidence. This repository contains the analysis code for a national survey of more than 1,600 U.S. emergency physicians and nurses. The survey examined where clinicians turned for information during that period and how reliance on different information sources was associated with adoption of three early-pandemic practices (PPE reuse, high-flow oxygen, and ivermectin). The analysis also examined the role of clinician decision-making autonomy.
 
-This repository contains the analysis code for a national survey study examining how emergency department (ED) clinicians used information sources early in the COVID-19 pandemic, and how those sources were associated with adoption of emerging clinical practices. The goal of this repository is to support transparency, reproducibility, and reuse of the analytic approach.
+## Research questions
 
-## Study goals
-
-Early in the COVID-19 pandemic, doctors and nurses had to make care decisions under extreme uncertainty. Guidance changed rapidly, and strong clinical evidence was often unavailable.
-
-In this study, we asked:
 * Where did ED clinicians get their information early in the pandemic?
 * Were some information sources linked to safer or more evidence-aligned decisions than others?
-
-Using survey data from over 1,600 U.S. emergency physicians and nurses, we examined how reliance on different information sources related to adoption of three early-pandemic practices: PPE reuse, high-flow oxygen, and ivermectin. We also examined the role of clinician decision-making autonomy.
 
 ## Key findings
 
@@ -36,13 +29,11 @@ Pipeline (script order)
 * 06_pca.R → PCA + loadings/scree/heatmap plots
 * 07_logistic_models.R → adjusted logistic models + forest plots
 * 08_innovation_factors.R → justification heatmaps/bars + unadjusted ORs
-* 09_key_visualizations.Rmd → assemble key figures (driver file)
-
-Please note that raw survey data are not publicly available due to confidentiality and data use agreements.
+* 09_key_visualizations.Rmd → runs scripts 04–08 and assembles the key figures and tables shown on the website
 
 ## Outputs
 
-View the exploratory data analysis and selected results: [christinahbr.github.io/clinical-decisions](https://christinahbr.github.io/clinical-decisions/) (source: [index.html](index.html), images in [results/](results/)).
+View the exploratory data analysis and selected results: [christinahbr.github.io/covid-clinician-information](https://christinahbr.github.io/covid-clinician-information/) (source: [index.html](index.html), images in [results/](results/)).
 
 Running the full pipeline will generate:
 * data/clean_data.rds (analysis-ready dataset)
@@ -51,7 +42,7 @@ Running the full pipeline will generate:
 
 ## How to run the analysis
 
-After cloning the repository and installing required packages, run the scripts sequentially. The analysis assumes the working directory is set to the project root.
+The raw survey data are not publicly available because of confidentiality and data use agreements, so the scripts are shared for transparency and will not run without the restricted data. With access to the data, install the required packages and run the scripts in order from the project root.
 
 ## Required Packages
 
