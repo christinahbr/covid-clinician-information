@@ -1,0 +1,2146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Results Compilation</title>
+<style>
+body { font-family: system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; line-height: 1.5; color: #222; margin: 0; }
+main { max-width: 960px; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
+h1 { font-size: 1.6rem; margin-top: 2.5rem; border-bottom: 1px solid #ddd; padding-bottom: .3rem; }
+h1.title { font-size: 2rem; border: 0; margin-top: 0; }
+h2 { font-size: 1.25rem; margin-top: 1.75rem; }
+.date { color: #666; margin-top: -.5rem; }
+nav ul { list-style: none; padding-left: 0; } nav li.l2 { padding-left: 1.25rem; }
+nav { background: #f6f8fa; border: 1px solid #e1e4e8; border-radius: 6px; padding: .5rem 1.25rem; }
+img { max-width: 100%; height: auto; display: block; margin: 1rem 0; }
+.tabwid { overflow-x: auto; }
+.header-section-number { color: #6a6a6a; margin-right: .4rem; }
+.tabwid {
+font-size: initial;
+padding-bottom: 1em;
+}
+.tabwid table{
+border-spacing:0px !important;
+border-collapse:collapse;
+line-height:1;
+margin-left:auto;
+margin-right:auto;
+border-width: 0;
+border-color: transparent;
+caption-side: top;
+}
+.tabwid-caption-bottom table{
+caption-side: bottom;
+}
+.tabwid_left table{
+margin-left:0;
+}
+.tabwid_right table{
+margin-right:0;
+}
+.tabwid td, .tabwid th {
+padding: 0;
+}
+.tabwid a {
+text-decoration: none;
+}
+.tabwid thead {
+background-color: transparent;
+}
+.tabwid tfoot {
+background-color: transparent;
+}
+.tabwid table tr {
+background-color: transparent;
+}
+.katex-display {
+margin: 0 0 !important;
+}
+
+</style>
+</head>
+<body>
+<main>
+<h1 class="title">Results Compilation</h1>
+<p class="date">2024-08-16</p>
+<nav><ul>
+<li class="l1"><a href="#table-one">1 Table One</a></li>
+<li class="l1"><a href="#distributions-of-information-source-use-and-quality">2 Distributions of Information Source Use and Quality</a></li>
+<li class="l2"><a href="#overall">2.1 Overall</a></li>
+<li class="l2"><a href="#by-provider-type">2.2 By Provider Type</a></li>
+<li class="l1"><a href="#distributions-of-organizational-attitudes">3 Distributions of Organizational Attitudes</a></li>
+<li class="l2"><a href="#overall-1">3.1 Overall</a></li>
+<li class="l2"><a href="#by-provider-type-1">3.2 By Provider Type</a></li>
+<li class="l1"><a href="#principal-component-analysis">4 Principal Component Analysis</a></li>
+<li class="l2"><a href="#variable-loadings">4.1 Variable Loadings</a></li>
+<li class="l2"><a href="#scree-plot">4.2 Scree Plot</a></li>
+<li class="l2"><a href="#heatmap">4.3 Heatmap</a></li>
+<li class="l1"><a href="#adoption-patterns">5 Adoption Patterns</a></li>
+<li class="l2"><a href="#adoption-of-covid-19-innovations-by-provider-type-and-decision-making-discretion">5.1 Adoption of COVID-19 Innovations by Provider Type and Decision-Making Discretion</a></li>
+<li class="l2"><a href="#clinician-ratings-of-information-access-and-reliability">5.2 Clinician Ratings of Information Access and Reliability</a></li>
+<li class="l2"><a href="#overlap-in-innovation-implementation">5.3 Overlap in Innovation Implementation</a></li>
+<li class="l1"><a href="#logistic-results">6 Logistic Results</a></li>
+<li class="l2"><a href="#ppe-reuse">6.1 PPE Reuse</a></li>
+<li class="l2"><a href="#high-flow-oxygen">6.2 High Flow Oxygen</a></li>
+<li class="l2"><a href="#ivermectin">6.3 Ivermectin</a></li>
+<li class="l1"><a href="#predictors-of-innovation-adoption-among-clinicians">7 Predictors of Innovation Adoption among Clinicians</a></li>
+<li class="l1"><a href="#clinician-reported-justifications-for-implementing-covid-19-innovations">8 Clinician-Reported Justifications for Implementing COVID-19 Innovations</a></li>
+</ul></nav>
+<div id="table-one" class="section level1" number="1">
+<h1><span class="header-section-number">1</span> Table One</h1>
+<div class="tabwid"><style>.cl-44dec2ca{}.cl-44d63678{font-family:'Arial';font-size:11pt;font-weight:bold;font-style:normal;text-decoration:none;color:rgba(0, 0, 0, 1.00);background-color:transparent;}.cl-44d63682{font-family:'Arial';font-size:11pt;font-weight:normal;font-style:normal;text-decoration:none;color:rgba(0, 0, 0, 1.00);background-color:transparent;}.cl-44d63683{font-family:'Arial';font-size:6.6pt;font-weight:normal;font-style:normal;text-decoration:none;color:rgba(0, 0, 0, 1.00);background-color:transparent;position: relative;bottom:3.3pt;}.cl-44d6368c{font-family:'Arial';font-size:8pt;font-weight:normal;font-style:normal;text-decoration:none;color:rgba(0, 0, 0, 1.00);background-color:transparent;}.cl-44d8253c{margin:0;text-align:left;border-bottom: 0 solid rgba(0, 0, 0, 1.00);border-top: 0 solid rgba(0, 0, 0, 1.00);border-left: 0 solid rgba(0, 0, 0, 1.00);border-right: 0 solid rgba(0, 0, 0, 1.00);padding-bottom:0;padding-top:0;padding-left:5pt;padding-right:5pt;line-height: 1;background-color:transparent;}.cl-44d82550{margin:0;text-align:center;border-bottom: 0 solid rgba(0, 0, 0, 1.00);border-top: 0 solid rgba(0, 0, 0, 1.00);border-left: 0 solid rgba(0, 0, 0, 1.00);border-right: 0 solid rgba(0, 0, 0, 1.00);padding-bottom:0;padding-top:0;padding-left:5pt;padding-right:5pt;line-height: 1;background-color:transparent;}.cl-44d82551{margin:0;text-align:left;border-bottom: 0 solid rgba(0, 0, 0, 1.00);border-top: 0 solid rgba(0, 0, 0, 1.00);border-left: 0 solid rgba(0, 0, 0, 1.00);border-right: 0 solid rgba(0, 0, 0, 1.00);padding-bottom:0;padding-top:0;padding-left:5pt;padding-right:5pt;line-height: 1;background-color:transparent;}.cl-44d82552{margin:0;text-align:center;border-bottom: 0 solid rgba(0, 0, 0, 1.00);border-top: 0 solid rgba(0, 0, 0, 1.00);border-left: 0 solid rgba(0, 0, 0, 1.00);border-right: 0 solid rgba(0, 0, 0, 1.00);padding-bottom:0;padding-top:0;padding-left:5pt;padding-right:5pt;line-height: 1;background-color:transparent;}.cl-44d8255a{margin:0;text-align:left;border-bottom: 0 solid rgba(0, 0, 0, 1.00);border-top: 0 solid rgba(0, 0, 0, 1.00);border-left: 0 solid rgba(0, 0, 0, 1.00);border-right: 0 solid rgba(0, 0, 0, 1.00);padding-bottom:0;padding-top:0;padding-left:15pt;padding-right:5pt;line-height: 1;background-color:transparent;}.cl-44d838b0{width:2in;background-color:transparent;vertical-align: middle;border-bottom: 1pt solid rgba(0, 0, 0, 1.00);border-top: 1pt solid rgba(0, 0, 0, 1.00);border-left: 0 solid rgba(0, 0, 0, 1.00);border-right: 0 solid rgba(0, 0, 0, 1.00);margin-bottom:0;margin-top:0;margin-left:0;margin-right:0;}.cl-44d838ba{width:1.024in;background-color:transparent;vertical-align: middle;border-bottom: 1pt solid rgba(0, 0, 0, 1.00);border-top: 1pt solid rgba(0, 0, 0, 1.00);border-left: 0 solid rgba(0, 0, 0, 1.00);border-right: 0 solid rgba(0, 0, 0, 1.00);margin-bottom:0;margin-top:0;margin-left:0;margin-right:0;}.cl-44d838bb{width:2in;background-color:transparent;vertical-align: top;border-bottom: 0 solid rgba(0, 0, 0, 1.00);border-top: 0 solid rgba(0, 0, 0, 1.00);border-left: 0 solid rgba(0, 0, 0, 1.00);border-right: 0 solid rgba(0, 0, 0, 1.00);margin-bottom:0;margin-top:0;margin-left:0;margin-right:0;}.cl-44d838c4{width:1.024in;background-color:transparent;vertical-align: top;border-bottom: 0 solid rgba(0, 0, 0, 1.00);border-top: 0 solid rgba(0, 0, 0, 1.00);border-left: 0 solid rgba(0, 0, 0, 1.00);border-right: 0 solid rgba(0, 0, 0, 1.00);margin-bottom:0;margin-top:0;margin-left:0;margin-right:0;}.cl-44d838c5{width:2in;background-color:transparent;vertical-align: top;border-bottom: 0 solid rgba(0, 0, 0, 1.00);border-top: 0 solid rgba(0, 0, 0, 1.00);border-left: 0 solid rgba(0, 0, 0, 1.00);border-right: 0 solid rgba(0, 0, 0, 1.00);margin-bottom:0;margin-top:0;margin-left:0;margin-right:0;}.cl-44d838c6{width:1.024in;background-color:transparent;vertical-align: top;border-bottom: 0 solid rgba(0, 0, 0, 1.00);border-top: 0 solid rgba(0, 0, 0, 1.00);border-left: 0 solid rgba(0, 0, 0, 1.00);border-right: 0 solid rgba(0, 0, 0, 1.00);margin-bottom:0;margin-top:0;margin-left:0;margin-right:0;}.cl-44d838ce{width:2in;background-color:transparent;vertical-align: top;border-bottom: 0 solid rgba(0, 0, 0, 1.00);border-top: 0 solid rgba(0, 0, 0, 1.00);border-left: 0 solid rgba(0, 0, 0, 1.00);border-right: 0 solid rgba(0, 0, 0, 1.00);margin-bottom:0;margin-top:0;margin-left:0;margin-right:0;}.cl-44d838cf{width:1.024in;background-color:transparent;vertical-align: top;border-bottom: 0 solid rgba(0, 0, 0, 1.00);border-top: 0 solid rgba(0, 0, 0, 1.00);border-left: 0 solid rgba(0, 0, 0, 1.00);border-right: 0 solid rgba(0, 0, 0, 1.00);margin-bottom:0;margin-top:0;margin-left:0;margin-right:0;}.cl-44d838d8{width:2in;background-color:transparent;vertical-align: top;border-bottom: 0 solid rgba(0, 0, 0, 1.00);border-top: 0 solid rgba(0, 0, 0, 1.00);border-left: 0 solid rgba(0, 0, 0, 1.00);border-right: 0 solid rgba(0, 0, 0, 1.00);margin-bottom:0;margin-top:0;margin-left:0;margin-right:0;}.cl-44d838d9{width:1.024in;background-color:transparent;vertical-align: top;border-bottom: 0 solid rgba(0, 0, 0, 1.00);border-top: 0 solid rgba(0, 0, 0, 1.00);border-left: 0 solid rgba(0, 0, 0, 1.00);border-right: 0 solid rgba(0, 0, 0, 1.00);margin-bottom:0;margin-top:0;margin-left:0;margin-right:0;}.cl-44d838da{width:2in;background-color:transparent;vertical-align: top;border-bottom: 0 solid rgba(0, 0, 0, 1.00);border-top: 0 solid rgba(0, 0, 0, 1.00);border-left: 0 solid rgba(0, 0, 0, 1.00);border-right: 0 solid rgba(0, 0, 0, 1.00);margin-bottom:0;margin-top:0;margin-left:0;margin-right:0;}.cl-44d838e2{width:1.024in;background-color:transparent;vertical-align: top;border-bottom: 0 solid rgba(0, 0, 0, 1.00);border-top: 0 solid rgba(0, 0, 0, 1.00);border-left: 0 solid rgba(0, 0, 0, 1.00);border-right: 0 solid rgba(0, 0, 0, 1.00);margin-bottom:0;margin-top:0;margin-left:0;margin-right:0;}.cl-44d838e3{width:2in;background-color:transparent;vertical-align: top;border-bottom: 0 solid rgba(0, 0, 0, 1.00);border-top: 0 solid rgba(0, 0, 0, 1.00);border-left: 0 solid rgba(0, 0, 0, 1.00);border-right: 0 solid rgba(0, 0, 0, 1.00);margin-bottom:0;margin-top:0;margin-left:0;margin-right:0;}.cl-44d838e4{width:1.024in;background-color:transparent;vertical-align: top;border-bottom: 0 solid rgba(0, 0, 0, 1.00);border-top: 0 solid rgba(0, 0, 0, 1.00);border-left: 0 solid rgba(0, 0, 0, 1.00);border-right: 0 solid rgba(0, 0, 0, 1.00);margin-bottom:0;margin-top:0;margin-left:0;margin-right:0;}.cl-44d838ec{width:2in;background-color:transparent;vertical-align: top;border-bottom: 0 solid rgba(0, 0, 0, 1.00);border-top: 0 solid rgba(0, 0, 0, 1.00);border-left: 0 solid rgba(0, 0, 0, 1.00);border-right: 0 solid rgba(0, 0, 0, 1.00);margin-bottom:0;margin-top:0;margin-left:0;margin-right:0;}.cl-44d838ed{width:1.024in;background-color:transparent;vertical-align: top;border-bottom: 0 solid rgba(0, 0, 0, 1.00);border-top: 0 solid rgba(0, 0, 0, 1.00);border-left: 0 solid rgba(0, 0, 0, 1.00);border-right: 0 solid rgba(0, 0, 0, 1.00);margin-bottom:0;margin-top:0;margin-left:0;margin-right:0;}.cl-44d838f6{width:2in;background-color:transparent;vertical-align: top;border-bottom: 1pt solid rgba(0, 0, 0, 1.00);border-top: 0 solid rgba(0, 0, 0, 1.00);border-left: 0 solid rgba(0, 0, 0, 1.00);border-right: 0 solid rgba(0, 0, 0, 1.00);margin-bottom:0;margin-top:0;margin-left:0;margin-right:0;}.cl-44d838f7{width:1.024in;background-color:transparent;vertical-align: top;border-bottom: 1pt solid rgba(0, 0, 0, 1.00);border-top: 0 solid rgba(0, 0, 0, 1.00);border-left: 0 solid rgba(0, 0, 0, 1.00);border-right: 0 solid rgba(0, 0, 0, 1.00);margin-bottom:0;margin-top:0;margin-left:0;margin-right:0;}.cl-44d838f8{width:2in;background-color:transparent;vertical-align: middle;border-bottom: 0 solid rgba(255, 255, 255, 0.00);border-top: 0 solid rgba(255, 255, 255, 0.00);border-left: 0 solid rgba(255, 255, 255, 0.00);border-right: 0 solid rgba(255, 255, 255, 0.00);margin-bottom:0;margin-top:0;margin-left:0;margin-right:0;}.cl-44d83900{width:1.024in;background-color:transparent;vertical-align: middle;border-bottom: 0 solid rgba(255, 255, 255, 0.00);border-top: 0 solid rgba(255, 255, 255, 0.00);border-left: 0 solid rgba(255, 255, 255, 0.00);border-right: 0 solid rgba(255, 255, 255, 0.00);margin-bottom:0;margin-top:0;margin-left:0;margin-right:0;}</style><table data-quarto-disable-processing="true" class="cl-44dec2ca"><thead><tr style="overflow-wrap:break-word;"><th class="cl-44d838b0"><p class="cl-44d8253c"><span class="cl-44d63678">Characteristic</span></p></th><th class="cl-44d838ba"><p class="cl-44d82550"><span class="cl-44d63678">MD</span><span class="cl-44d63682">  </span><br><span class="cl-44d63682">N = 808</span><span class="cl-44d63683">1</span></p></th><th class="cl-44d838ba"><p class="cl-44d82550"><span class="cl-44d63678">RN</span><span class="cl-44d63682">  </span><br><span class="cl-44d63682">N = 822</span><span class="cl-44d63683">1</span></p></th></tr></thead><tbody><tr style="overflow-wrap:break-word;"><td class="cl-44d838bb"><p class="cl-44d82551"><span class="cl-44d6368c">Age</span></p></td><td class="cl-44d838c4"><p class="cl-44d82552"><span class="cl-44d6368c">47 (40, 55)</span></p></td><td class="cl-44d838c4"><p class="cl-44d82552"><span class="cl-44d6368c">43 (35, 51)</span></p></td></tr><tr style="overflow-wrap:break-word;"><td class="cl-44d838c5"><p class="cl-44d8255a"><span class="cl-44d6368c">Unknown</span></p></td><td class="cl-44d838c6"><p class="cl-44d82552"><span class="cl-44d6368c">42</span></p></td><td class="cl-44d838c6"><p class="cl-44d82552"><span class="cl-44d6368c">64</span></p></td></tr><tr style="overflow-wrap:break-word;"><td class="cl-44d838bb"><p class="cl-44d82551"><span class="cl-44d6368c">Years Since Training</span></p></td><td class="cl-44d838c4"><p class="cl-44d82552"><span class="cl-44d6368c">16 (8, 24)</span></p></td><td class="cl-44d838c4"><p class="cl-44d82552"><span class="cl-44d6368c">13 (8, 22)</span></p></td></tr><tr style="overflow-wrap:break-word;"><td class="cl-44d838ce"><p class="cl-44d8255a"><span class="cl-44d6368c">Unknown</span></p></td><td class="cl-44d838cf"><p class="cl-44d82552"><span class="cl-44d6368c">53</span></p></td><td class="cl-44d838cf"><p class="cl-44d82552"><span class="cl-44d6368c">79</span></p></td></tr><tr style="overflow-wrap:break-word;"><td class="cl-44d838d8"><p class="cl-44d82551"><span class="cl-44d6368c">Gender</span></p></td><td class="cl-44d838d9"><p class="cl-44d82552"><span class="cl-44d6368c"></span></p></td><td class="cl-44d838d9"><p class="cl-44d82552"><span class="cl-44d6368c"></span></p></td></tr><tr style="overflow-wrap:break-word;"><td class="cl-44d838bb"><p class="cl-44d8255a"><span class="cl-44d6368c">Female</span></p></td><td class="cl-44d838c4"><p class="cl-44d82552"><span class="cl-44d6368c">210 (27%)</span></p></td><td class="cl-44d838c4"><p class="cl-44d82552"><span class="cl-44d6368c">593 (78%)</span></p></td></tr><tr style="overflow-wrap:break-word;"><td class="cl-44d838bb"><p class="cl-44d8255a"><span class="cl-44d6368c">Male</span></p></td><td class="cl-44d838c4"><p class="cl-44d82552"><span class="cl-44d6368c">547 (71%)</span></p></td><td class="cl-44d838c4"><p class="cl-44d82552"><span class="cl-44d6368c">152 (20%)</span></p></td></tr><tr style="overflow-wrap:break-word;"><td class="cl-44d838bb"><p class="cl-44d8255a"><span class="cl-44d6368c">Nonbinary</span></p></td><td class="cl-44d838c4"><p class="cl-44d82552"><span class="cl-44d6368c">1 (0.1%)</span></p></td><td class="cl-44d838c4"><p class="cl-44d82552"><span class="cl-44d6368c">3 (0.4%)</span></p></td></tr><tr style="overflow-wrap:break-word;"><td class="cl-44d838bb"><p class="cl-44d8255a"><span class="cl-44d6368c">Gender not listed/prefer to self describe (Please specify):</span></p></td><td class="cl-44d838c4"><p class="cl-44d82552"><span class="cl-44d6368c">1 (0.1%)</span></p></td><td class="cl-44d838c4"><p class="cl-44d82552"><span class="cl-44d6368c">1 (0.1%)</span></p></td></tr><tr style="overflow-wrap:break-word;"><td class="cl-44d838bb"><p class="cl-44d8255a"><span class="cl-44d6368c">Prefer not to answer</span></p></td><td class="cl-44d838c4"><p class="cl-44d82552"><span class="cl-44d6368c">12 (1.6%)</span></p></td><td class="cl-44d838c4"><p class="cl-44d82552"><span class="cl-44d6368c">9 (1.2%)</span></p></td></tr><tr style="overflow-wrap:break-word;"><td class="cl-44d838ce"><p class="cl-44d8255a"><span class="cl-44d6368c">Unknown</span></p></td><td class="cl-44d838cf"><p class="cl-44d82552"><span class="cl-44d6368c">37</span></p></td><td class="cl-44d838cf"><p class="cl-44d82552"><span class="cl-44d6368c">64</span></p></td></tr><tr style="overflow-wrap:break-word;"><td class="cl-44d838da"><p class="cl-44d82551"><span class="cl-44d6368c">Race</span></p></td><td class="cl-44d838e2"><p class="cl-44d82552"><span class="cl-44d6368c"></span></p></td><td class="cl-44d838e2"><p class="cl-44d82552"><span class="cl-44d6368c"></span></p></td></tr><tr style="overflow-wrap:break-word;"><td class="cl-44d838bb"><p class="cl-44d8255a"><span class="cl-44d6368c">White </span></p></td><td class="cl-44d838c4"><p class="cl-44d82552"><span class="cl-44d6368c">581 (77%)</span></p></td><td class="cl-44d838c4"><p class="cl-44d82552"><span class="cl-44d6368c">640 (85%)</span></p></td></tr><tr style="overflow-wrap:break-word;"><td class="cl-44d838bb"><p class="cl-44d8255a"><span class="cl-44d6368c">Black or African American </span></p></td><td class="cl-44d838c4"><p class="cl-44d82552"><span class="cl-44d6368c">20 (2.7%)</span></p></td><td class="cl-44d838c4"><p class="cl-44d82552"><span class="cl-44d6368c">28 (3.7%)</span></p></td></tr><tr style="overflow-wrap:break-word;"><td class="cl-44d838bb"><p class="cl-44d8255a"><span class="cl-44d6368c">Asian </span></p></td><td class="cl-44d838c4"><p class="cl-44d82552"><span class="cl-44d6368c">80 (11%)</span></p></td><td class="cl-44d838c4"><p class="cl-44d82552"><span class="cl-44d6368c">28 (3.7%)</span></p></td></tr><tr style="overflow-wrap:break-word;"><td class="cl-44d838bb"><p class="cl-44d8255a"><span class="cl-44d6368c">American Indian or Alaska Native </span></p></td><td class="cl-44d838c4"><p class="cl-44d82552"><span class="cl-44d6368c">0 (0%)</span></p></td><td class="cl-44d838c4"><p class="cl-44d82552"><span class="cl-44d6368c">5 (0.7%)</span></p></td></tr><tr style="overflow-wrap:break-word;"><td class="cl-44d838bb"><p class="cl-44d8255a"><span class="cl-44d6368c">Native Hawaiian or Other Pacific Islander </span></p></td><td class="cl-44d838c4"><p class="cl-44d82552"><span class="cl-44d6368c">1 (0.1%)</span></p></td><td class="cl-44d838c4"><p class="cl-44d82552"><span class="cl-44d6368c">1 (0.1%)</span></p></td></tr><tr style="overflow-wrap:break-word;"><td class="cl-44d838bb"><p class="cl-44d8255a"><span class="cl-44d6368c">Multiple races</span></p></td><td class="cl-44d838c4"><p class="cl-44d82552"><span class="cl-44d6368c">17 (2.3%)</span></p></td><td class="cl-44d838c4"><p class="cl-44d82552"><span class="cl-44d6368c">15 (2.0%)</span></p></td></tr><tr style="overflow-wrap:break-word;"><td class="cl-44d838bb"><p class="cl-44d8255a"><span class="cl-44d6368c">Prefer not to answer </span></p></td><td class="cl-44d838c4"><p class="cl-44d82552"><span class="cl-44d6368c">53 (7.0%)</span></p></td><td class="cl-44d838c4"><p class="cl-44d82552"><span class="cl-44d6368c">32 (4.3%)</span></p></td></tr><tr style="overflow-wrap:break-word;"><td class="cl-44d838ce"><p class="cl-44d8255a"><span class="cl-44d6368c">Unknown</span></p></td><td class="cl-44d838cf"><p class="cl-44d82552"><span class="cl-44d6368c">56</span></p></td><td class="cl-44d838cf"><p class="cl-44d82552"><span class="cl-44d6368c">73</span></p></td></tr><tr style="overflow-wrap:break-word;"><td class="cl-44d838e3"><p class="cl-44d82551"><span class="cl-44d6368c">Hispanic</span></p></td><td class="cl-44d838e4"><p class="cl-44d82552"><span class="cl-44d6368c"></span></p></td><td class="cl-44d838e4"><p class="cl-44d82552"><span class="cl-44d6368c"></span></p></td></tr><tr style="overflow-wrap:break-word;"><td class="cl-44d838bb"><p class="cl-44d8255a"><span class="cl-44d6368c">No, not Hispanic or Latino</span></p></td><td class="cl-44d838c4"><p class="cl-44d82552"><span class="cl-44d6368c">721 (94%)</span></p></td><td class="cl-44d838c4"><p class="cl-44d82552"><span class="cl-44d6368c">705 (93%)</span></p></td></tr><tr style="overflow-wrap:break-word;"><td class="cl-44d838bb"><p class="cl-44d8255a"><span class="cl-44d6368c">Yes, Hispanic or Latino</span></p></td><td class="cl-44d838c4"><p class="cl-44d82552"><span class="cl-44d6368c">49 (6.4%)</span></p></td><td class="cl-44d838c4"><p class="cl-44d82552"><span class="cl-44d6368c">52 (6.9%)</span></p></td></tr><tr style="overflow-wrap:break-word;"><td class="cl-44d838ce"><p class="cl-44d8255a"><span class="cl-44d6368c">Unknown</span></p></td><td class="cl-44d838cf"><p class="cl-44d82552"><span class="cl-44d6368c">38</span></p></td><td class="cl-44d838cf"><p class="cl-44d82552"><span class="cl-44d6368c">65</span></p></td></tr><tr style="overflow-wrap:break-word;"><td class="cl-44d838bb"><p class="cl-44d82551"><span class="cl-44d6368c">RUCA Regions</span></p></td><td class="cl-44d838c4"><p class="cl-44d82552"><span class="cl-44d6368c"></span></p></td><td class="cl-44d838c4"><p class="cl-44d82552"><span class="cl-44d6368c"></span></p></td></tr><tr style="overflow-wrap:break-word;"><td class="cl-44d838bb"><p class="cl-44d8255a"><span class="cl-44d6368c">Urban</span></p></td><td class="cl-44d838c4"><p class="cl-44d82552"><span class="cl-44d6368c">743 (93%)</span></p></td><td class="cl-44d838c4"><p class="cl-44d82552"><span class="cl-44d6368c">679 (83%)</span></p></td></tr><tr style="overflow-wrap:break-word;"><td class="cl-44d838bb"><p class="cl-44d8255a"><span class="cl-44d6368c">Suburban</span></p></td><td class="cl-44d838c4"><p class="cl-44d82552"><span class="cl-44d6368c">43 (5.4%)</span></p></td><td class="cl-44d838c4"><p class="cl-44d82552"><span class="cl-44d6368c">75 (9.1%)</span></p></td></tr><tr style="overflow-wrap:break-word;"><td class="cl-44d838bb"><p class="cl-44d8255a"><span class="cl-44d6368c">Rural</span></p></td><td class="cl-44d838c4"><p class="cl-44d82552"><span class="cl-44d6368c">17 (2.1%)</span></p></td><td class="cl-44d838c4"><p class="cl-44d82552"><span class="cl-44d6368c">66 (8.0%)</span></p></td></tr><tr style="overflow-wrap:break-word;"><td class="cl-44d838ec"><p class="cl-44d8255a"><span class="cl-44d6368c">Unknown</span></p></td><td class="cl-44d838ed"><p class="cl-44d82552"><span class="cl-44d6368c">5</span></p></td><td class="cl-44d838ed"><p class="cl-44d82552"><span class="cl-44d6368c">2</span></p></td></tr><tr style="overflow-wrap:break-word;"><td class="cl-44d838bb"><p class="cl-44d82551"><span class="cl-44d6368c">Magnet Status</span></p></td><td class="cl-44d838c4"><p class="cl-44d82552"><span class="cl-44d6368c"></span></p></td><td class="cl-44d838c4"><p class="cl-44d82552"><span class="cl-44d6368c"></span></p></td></tr><tr style="overflow-wrap:break-word;"><td class="cl-44d838bb"><p class="cl-44d8255a"><span class="cl-44d6368c">Yes</span></p></td><td class="cl-44d838c4"><p class="cl-44d82552"><span class="cl-44d6368c">279 (36%)</span></p></td><td class="cl-44d838c4"><p class="cl-44d82552"><span class="cl-44d6368c">276 (36%)</span></p></td></tr><tr style="overflow-wrap:break-word;"><td class="cl-44d838bb"><p class="cl-44d8255a"><span class="cl-44d6368c">No</span></p></td><td class="cl-44d838c4"><p class="cl-44d82552"><span class="cl-44d6368c">109 (14%)</span></p></td><td class="cl-44d838c4"><p class="cl-44d82552"><span class="cl-44d6368c">413 (55%)</span></p></td></tr><tr style="overflow-wrap:break-word;"><td class="cl-44d838bb"><p class="cl-44d8255a"><span class="cl-44d6368c">I don&#39;t know</span></p></td><td class="cl-44d838c4"><p class="cl-44d82552"><span class="cl-44d6368c">381 (50%)</span></p></td><td class="cl-44d838c4"><p class="cl-44d82552"><span class="cl-44d6368c">68 (9.0%)</span></p></td></tr><tr style="overflow-wrap:break-word;"><td class="cl-44d838f6"><p class="cl-44d8255a"><span class="cl-44d6368c">Unknown</span></p></td><td class="cl-44d838f7"><p class="cl-44d82552"><span class="cl-44d6368c">39</span></p></td><td class="cl-44d838f7"><p class="cl-44d82552"><span class="cl-44d6368c">65</span></p></td></tr></tbody><tfoot><tr style="overflow-wrap:break-word;"><td colspan="3" class="cl-44d838f8"><p class="cl-44d8253c"><span class="cl-44d63683">1</span><span class="cl-44d63682">Median (Q1, Q3); n (%)</span></p></td></tr></tfoot></table></div>
+</div>
+<div id="distributions-of-information-source-use-and-quality" class="section level1 tabset" number="2">
+<h1><span class="header-section-number">2</span>
+Distributions of Information Source Use and Quality</h1>
+<div id="overall" class="section level2" number="2.1">
+<h2><span class="header-section-number">2.1</span> Overall</h2>
+<p><img src="results/source_use_overall_a.png" alt="Distributions of Information Source Use and Quality – Overall" loading="lazy" width="768"><img src="results/source_use_overall_b.png" alt="Distributions of Information Source Use and Quality – Overall" loading="lazy" width="768"><img src="results/source_use_overall_c.png" alt="Distributions of Information Source Use and Quality – Overall" loading="lazy" width="768"></p>
+</div>
+<div id="by-provider-type" class="section level2" number="2.2">
+<h2><span class="header-section-number">2.2</span> By Provider Type</h2>
+<p><img src="results/source_use_by_provider_a.png" alt="Distributions of Information Source Use and Quality – By Provider Type" loading="lazy" width="768"><img src="results/source_use_by_provider_b.png" alt="Distributions of Information Source Use and Quality – By Provider Type" loading="lazy" width="768"><img src="results/source_use_by_provider_c.png" alt="Distributions of Information Source Use and Quality – By Provider Type" loading="lazy" width="768"></p>
+</div>
+</div>
+<div id="distributions-of-organizational-attitudes" class="section level1 tabset" number="3">
+<h1><span class="header-section-number">3</span>
+Distributions of Organizational Attitudes</h1>
+<div id="overall-1" class="section level2" number="3.1">
+<h2><span class="header-section-number">3.1</span> Overall</h2>
+<p><img src="results/org_attitudes_overall.png" alt="Distributions of Organizational Attitudes – Overall" loading="lazy" width="768"></p>
+</div>
+<div id="by-provider-type-1" class="section level2" number="3.2">
+<h2><span class="header-section-number">3.2</span> By Provider Type</h2>
+<p><img src="results/org_attitudes_by_provider.png" alt="Distributions of Organizational Attitudes – By Provider Type" loading="lazy" width="768"></p>
+</div>
+</div>
+<div id="principal-component-analysis" class="section level1 tabset" number="4">
+<h1><span class="header-section-number">4</span>
+Principal Component Analysis</h1>
+<div id="variable-loadings" class="section level2" number="4.1">
+<h2><span class="header-section-number">4.1</span> Variable
+Loadings</h2>
+<p><img src="results/pca_loadings.png" alt="Principal Component Analysis – Variable Loadings" loading="lazy" width="1056"></p>
+</div>
+<div id="scree-plot" class="section level2" number="4.2">
+<h2><span class="header-section-number">4.2</span> Scree Plot</h2>
+<p><img src="results/pca_scree.png" alt="Principal Component Analysis – Scree Plot" loading="lazy" width="480"></p>
+</div>
+<div id="heatmap" class="section level2" number="4.3">
+<h2><span class="header-section-number">4.3</span> Heatmap</h2>
+<p>Principal Component Analysis of Clinician Information Sources During
+the Early COVID-19 Pandemic</p>
+<p>We relied on four dimensions, corresponding to: (1) professional
+networks (e.g., ED leadership, hospital leadership), (2) news and social
+media (e.g., Facebook, Twitter/X), (3) academic publications (e.g.,
+peer-reviewed journals, society communications), and (4) blogs and
+podcasts. Only factor loadings greater than 0.5 are noted, representing
+strong associations between information sources and their respective
+components.</p>
+<p><img src="results/heatmap_rotated.png" alt="Principal Component Analysis – Heatmap" loading="lazy" width="80%" style="display: block; margin: auto;"></p>
+</div>
+</div>
+<div id="adoption-patterns" class="section level1" number="5">
+<h1><span class="header-section-number">5</span> Adoption Patterns</h1>
+<div id="adoption-of-covid-19-innovations-by-provider-type-and-decision-making-discretion" class="section level2" number="5.1">
+<h2><span class="header-section-number">5.1</span> Adoption of COVID-19
+Innovations by Provider Type and Decision-Making Discretion</h2>
+<p>Number and percentage of clinicians who adopted each innovation,
+shown overall and by provider type (nurses vs. physicians). Results are
+presented for all clinicians and for the subset with decision-making
+discretion for each innovation.</p>
+<div id="vorpwftqzk" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
+<style>#vorpwftqzk table {
+font-family: system-ui, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
+-webkit-font-smoothing: antialiased;
+-moz-osx-font-smoothing: grayscale;
+}
+#vorpwftqzk thead, #vorpwftqzk tbody, #vorpwftqzk tfoot, #vorpwftqzk tr, #vorpwftqzk td, #vorpwftqzk th {
+border-style: none;
+}
+#vorpwftqzk p {
+margin: 0;
+padding: 0;
+}
+#vorpwftqzk .gt_table {
+display: table;
+border-collapse: collapse;
+line-height: normal;
+margin-left: auto;
+margin-right: auto;
+color: #333333;
+font-size: 12px;
+font-weight: normal;
+font-style: normal;
+background-color: #FFFFFF;
+width: auto;
+border-top-style: solid;
+border-top-width: 2px;
+border-top-color: #A8A8A8;
+border-right-style: none;
+border-right-width: 2px;
+border-right-color: #D3D3D3;
+border-bottom-style: solid;
+border-bottom-width: 2px;
+border-bottom-color: #A8A8A8;
+border-left-style: none;
+border-left-width: 2px;
+border-left-color: #D3D3D3;
+}
+#vorpwftqzk .gt_caption {
+padding-top: 4px;
+padding-bottom: 4px;
+}
+#vorpwftqzk .gt_title {
+color: #333333;
+font-size: 125%;
+font-weight: initial;
+padding-top: 4px;
+padding-bottom: 4px;
+padding-left: 5px;
+padding-right: 5px;
+border-bottom-color: #FFFFFF;
+border-bottom-width: 0;
+}
+#vorpwftqzk .gt_subtitle {
+color: #333333;
+font-size: 85%;
+font-weight: initial;
+padding-top: 3px;
+padding-bottom: 5px;
+padding-left: 5px;
+padding-right: 5px;
+border-top-color: #FFFFFF;
+border-top-width: 0;
+}
+#vorpwftqzk .gt_heading {
+background-color: #FFFFFF;
+text-align: center;
+border-bottom-color: #FFFFFF;
+border-left-style: none;
+border-left-width: 1px;
+border-left-color: #D3D3D3;
+border-right-style: none;
+border-right-width: 1px;
+border-right-color: #D3D3D3;
+}
+#vorpwftqzk .gt_bottom_border {
+border-bottom-style: solid;
+border-bottom-width: 2px;
+border-bottom-color: #D3D3D3;
+}
+#vorpwftqzk .gt_col_headings {
+border-top-style: solid;
+border-top-width: 2px;
+border-top-color: #D3D3D3;
+border-bottom-style: solid;
+border-bottom-width: 2px;
+border-bottom-color: #D3D3D3;
+border-left-style: none;
+border-left-width: 1px;
+border-left-color: #D3D3D3;
+border-right-style: none;
+border-right-width: 1px;
+border-right-color: #D3D3D3;
+}
+#vorpwftqzk .gt_col_heading {
+color: #333333;
+background-color: #FFFFFF;
+font-size: 100%;
+font-weight: normal;
+text-transform: inherit;
+border-left-style: none;
+border-left-width: 1px;
+border-left-color: #D3D3D3;
+border-right-style: none;
+border-right-width: 1px;
+border-right-color: #D3D3D3;
+vertical-align: bottom;
+padding-top: 5px;
+padding-bottom: 6px;
+padding-left: 5px;
+padding-right: 5px;
+overflow-x: hidden;
+}
+#vorpwftqzk .gt_column_spanner_outer {
+color: #333333;
+background-color: #FFFFFF;
+font-size: 100%;
+font-weight: normal;
+text-transform: inherit;
+padding-top: 0;
+padding-bottom: 0;
+padding-left: 4px;
+padding-right: 4px;
+}
+#vorpwftqzk .gt_column_spanner_outer:first-child {
+padding-left: 0;
+}
+#vorpwftqzk .gt_column_spanner_outer:last-child {
+padding-right: 0;
+}
+#vorpwftqzk .gt_column_spanner {
+border-bottom-style: solid;
+border-bottom-width: 2px;
+border-bottom-color: #D3D3D3;
+vertical-align: bottom;
+padding-top: 5px;
+padding-bottom: 5px;
+overflow-x: hidden;
+display: inline-block;
+width: 100%;
+}
+#vorpwftqzk .gt_spanner_row {
+border-bottom-style: hidden;
+}
+#vorpwftqzk .gt_group_heading {
+padding-top: 8px;
+padding-bottom: 8px;
+padding-left: 5px;
+padding-right: 5px;
+color: #333333;
+background-color: #FFFFFF;
+font-size: 100%;
+font-weight: initial;
+text-transform: inherit;
+border-top-style: solid;
+border-top-width: 2px;
+border-top-color: #D3D3D3;
+border-bottom-style: solid;
+border-bottom-width: 2px;
+border-bottom-color: #D3D3D3;
+border-left-style: none;
+border-left-width: 1px;
+border-left-color: #D3D3D3;
+border-right-style: none;
+border-right-width: 1px;
+border-right-color: #D3D3D3;
+vertical-align: middle;
+text-align: left;
+}
+#vorpwftqzk .gt_empty_group_heading {
+padding: 0.5px;
+color: #333333;
+background-color: #FFFFFF;
+font-size: 100%;
+font-weight: initial;
+border-top-style: solid;
+border-top-width: 2px;
+border-top-color: #D3D3D3;
+border-bottom-style: solid;
+border-bottom-width: 2px;
+border-bottom-color: #D3D3D3;
+vertical-align: middle;
+}
+#vorpwftqzk .gt_from_md > :first-child {
+margin-top: 0;
+}
+#vorpwftqzk .gt_from_md > :last-child {
+margin-bottom: 0;
+}
+#vorpwftqzk .gt_row {
+padding-top: 8px;
+padding-bottom: 8px;
+padding-left: 5px;
+padding-right: 5px;
+margin: 10px;
+border-top-style: solid;
+border-top-width: 1px;
+border-top-color: #D3D3D3;
+border-left-style: none;
+border-left-width: 1px;
+border-left-color: #D3D3D3;
+border-right-style: none;
+border-right-width: 1px;
+border-right-color: #D3D3D3;
+vertical-align: middle;
+overflow-x: hidden;
+}
+#vorpwftqzk .gt_stub {
+color: #333333;
+background-color: #FFFFFF;
+font-size: 100%;
+font-weight: initial;
+text-transform: inherit;
+border-right-style: solid;
+border-right-width: 2px;
+border-right-color: #D3D3D3;
+padding-left: 5px;
+padding-right: 5px;
+}
+#vorpwftqzk .gt_stub_row_group {
+color: #333333;
+background-color: #FFFFFF;
+font-size: 100%;
+font-weight: initial;
+text-transform: inherit;
+border-right-style: solid;
+border-right-width: 2px;
+border-right-color: #D3D3D3;
+padding-left: 5px;
+padding-right: 5px;
+vertical-align: top;
+}
+#vorpwftqzk .gt_row_group_first td {
+border-top-width: 2px;
+}
+#vorpwftqzk .gt_row_group_first th {
+border-top-width: 2px;
+}
+#vorpwftqzk .gt_summary_row {
+color: #333333;
+background-color: #FFFFFF;
+text-transform: inherit;
+padding-top: 8px;
+padding-bottom: 8px;
+padding-left: 5px;
+padding-right: 5px;
+}
+#vorpwftqzk .gt_first_summary_row {
+border-top-style: solid;
+border-top-color: #D3D3D3;
+}
+#vorpwftqzk .gt_first_summary_row.thick {
+border-top-width: 2px;
+}
+#vorpwftqzk .gt_last_summary_row {
+padding-top: 8px;
+padding-bottom: 8px;
+padding-left: 5px;
+padding-right: 5px;
+border-bottom-style: solid;
+border-bottom-width: 2px;
+border-bottom-color: #D3D3D3;
+}
+#vorpwftqzk .gt_grand_summary_row {
+color: #333333;
+background-color: #FFFFFF;
+text-transform: inherit;
+padding-top: 8px;
+padding-bottom: 8px;
+padding-left: 5px;
+padding-right: 5px;
+}
+#vorpwftqzk .gt_first_grand_summary_row {
+padding-top: 8px;
+padding-bottom: 8px;
+padding-left: 5px;
+padding-right: 5px;
+border-top-style: double;
+border-top-width: 6px;
+border-top-color: #D3D3D3;
+}
+#vorpwftqzk .gt_last_grand_summary_row_top {
+padding-top: 8px;
+padding-bottom: 8px;
+padding-left: 5px;
+padding-right: 5px;
+border-bottom-style: double;
+border-bottom-width: 6px;
+border-bottom-color: #D3D3D3;
+}
+#vorpwftqzk .gt_striped {
+background-color: rgba(128, 128, 128, 0.05);
+}
+#vorpwftqzk .gt_table_body {
+border-top-style: solid;
+border-top-width: 2px;
+border-top-color: #D3D3D3;
+border-bottom-style: solid;
+border-bottom-width: 2px;
+border-bottom-color: #D3D3D3;
+}
+#vorpwftqzk .gt_footnotes {
+color: #333333;
+background-color: #FFFFFF;
+border-bottom-style: none;
+border-bottom-width: 2px;
+border-bottom-color: #D3D3D3;
+border-left-style: none;
+border-left-width: 2px;
+border-left-color: #D3D3D3;
+border-right-style: none;
+border-right-width: 2px;
+border-right-color: #D3D3D3;
+}
+#vorpwftqzk .gt_footnote {
+margin: 0px;
+font-size: 90%;
+padding-top: 4px;
+padding-bottom: 4px;
+padding-left: 5px;
+padding-right: 5px;
+}
+#vorpwftqzk .gt_sourcenotes {
+color: #333333;
+background-color: #FFFFFF;
+border-bottom-style: none;
+border-bottom-width: 2px;
+border-bottom-color: #D3D3D3;
+border-left-style: none;
+border-left-width: 2px;
+border-left-color: #D3D3D3;
+border-right-style: none;
+border-right-width: 2px;
+border-right-color: #D3D3D3;
+}
+#vorpwftqzk .gt_sourcenote {
+font-size: 90%;
+padding-top: 4px;
+padding-bottom: 4px;
+padding-left: 5px;
+padding-right: 5px;
+}
+#vorpwftqzk .gt_left {
+text-align: left;
+}
+#vorpwftqzk .gt_center {
+text-align: center;
+}
+#vorpwftqzk .gt_right {
+text-align: right;
+font-variant-numeric: tabular-nums;
+}
+#vorpwftqzk .gt_font_normal {
+font-weight: normal;
+}
+#vorpwftqzk .gt_font_bold {
+font-weight: bold;
+}
+#vorpwftqzk .gt_font_italic {
+font-style: italic;
+}
+#vorpwftqzk .gt_super {
+font-size: 65%;
+}
+#vorpwftqzk .gt_footnote_marks {
+font-size: 75%;
+vertical-align: 0.4em;
+position: initial;
+}
+#vorpwftqzk .gt_asterisk {
+font-size: 100%;
+vertical-align: 0;
+}
+#vorpwftqzk .gt_indent_1 {
+text-indent: 5px;
+}
+#vorpwftqzk .gt_indent_2 {
+text-indent: 10px;
+}
+#vorpwftqzk .gt_indent_3 {
+text-indent: 15px;
+}
+#vorpwftqzk .gt_indent_4 {
+text-indent: 20px;
+}
+#vorpwftqzk .gt_indent_5 {
+text-indent: 25px;
+}
+#vorpwftqzk .katex-display {
+display: inline-flex !important;
+margin-bottom: 0.75em !important;
+}
+#vorpwftqzk div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
+height: 0px !important;
+}
+</style>
+<table class="gt_table" data-quarto-disable-processing="false" data-quarto-bootstrap="false">
+  <thead>
+    <tr class="gt_heading">
+      <td colspan="5" class="gt_heading gt_title gt_font_normal" style>Innovation Adoption by Provider Type</td>
+    </tr>
+    <tr class="gt_heading">
+      <td colspan="5" class="gt_heading gt_subtitle gt_font_normal gt_bottom_border" style>Number and percentage of adopters</td>
+    </tr>
+    <tr class="gt_col_headings gt_spanner_row">
+      <th class="gt_col_heading gt_columns_bottom_border gt_left" rowspan="2" colspan="1" scope="col" id="innovation">Innovation</th>
+      <th class="gt_col_heading gt_columns_bottom_border gt_center" rowspan="2" colspan="1" scope="col" id="subset">Sample</th>
+      <th class="gt_center gt_columns_top_border gt_column_spanner_outer" rowspan="1" colspan="2" scope="colgroup" id="Clinician Type">
+        <div class="gt_column_spanner">Clinician Type</div>
+      </th>
+      <th class="gt_col_heading gt_columns_bottom_border gt_right" rowspan="2" colspan="1" scope="col" id="Total">Total</th>
+    </tr>
+    <tr class="gt_col_headings">
+      <th class="gt_col_heading gt_columns_bottom_border gt_right" rowspan="1" colspan="1" scope="col" id="MD">Physicians</th>
+      <th class="gt_col_heading gt_columns_bottom_border gt_right" rowspan="1" colspan="1" scope="col" id="RN">Nurses</th>
+    </tr>
+  </thead>
+  <tbody class="gt_table_body">
+    <tr><td headers="innovation" class="gt_row gt_left">PPE reuse</td>
+<td headers="subset" class="gt_row gt_center">All clinicians</td>
+<td headers="MD" class="gt_row gt_right">729 (93.1%)</td>
+<td headers="RN" class="gt_row gt_right">731 (93.4%)</td>
+<td headers="Total" class="gt_row gt_right">1460 (93.2%)</td></tr>
+    <tr><td headers="innovation" class="gt_row gt_left gt_striped">PPE reuse</td>
+<td headers="subset" class="gt_row gt_center gt_striped">Flexible for this innovation</td>
+<td headers="MD" class="gt_row gt_right gt_striped">305 (89.2%)</td>
+<td headers="RN" class="gt_row gt_right gt_striped">153 (85.5%)</td>
+<td headers="Total" class="gt_row gt_right gt_striped">458 (87.9%)</td></tr>
+    <tr><td headers="innovation" class="gt_row gt_left">High-flow oxygen</td>
+<td headers="subset" class="gt_row gt_center">All clinicians</td>
+<td headers="MD" class="gt_row gt_right">690 (88.2%)</td>
+<td headers="RN" class="gt_row gt_right">555 (71.2%)</td>
+<td headers="Total" class="gt_row gt_right">1245 (79.7%)</td></tr>
+    <tr><td headers="innovation" class="gt_row gt_left gt_striped">High-flow oxygen</td>
+<td headers="subset" class="gt_row gt_center gt_striped">Flexible for this innovation</td>
+<td headers="MD" class="gt_row gt_right gt_striped">658 (90.8%)</td>
+<td headers="RN" class="gt_row gt_right gt_striped">431 (81.6%)</td>
+<td headers="Total" class="gt_row gt_right gt_striped">1089 (86.9%)</td></tr>
+    <tr><td headers="innovation" class="gt_row gt_left">Ivermectin</td>
+<td headers="subset" class="gt_row gt_center">All clinicians</td>
+<td headers="MD" class="gt_row gt_right">37 (4.7%)</td>
+<td headers="RN" class="gt_row gt_right">67 (8.6%)</td>
+<td headers="Total" class="gt_row gt_right">104 (6.7%)</td></tr>
+    <tr><td headers="innovation" class="gt_row gt_left gt_striped">Ivermectin</td>
+<td headers="subset" class="gt_row gt_center gt_striped">Flexible for this innovation</td>
+<td headers="MD" class="gt_row gt_right gt_striped">30 (5.0%)</td>
+<td headers="RN" class="gt_row gt_right gt_striped">29 (15.9%)</td>
+<td headers="Total" class="gt_row gt_right gt_striped">59 (7.5%)</td></tr>
+  </tbody>
+  
+  
+</table>
+</div>
+</div>
+<div id="clinician-ratings-of-information-access-and-reliability" class="section level2" number="5.2">
+<h2><span class="header-section-number">5.2</span> Clinician Ratings of
+Information Access and Reliability</h2>
+<p>Clinician ratings of information use and perceived reliability across
+source categories during early COVID-19 (Mar–Jun 2020). Bars show means
+by clinician type (MD vs. RN) with 95% CIs; percentages indicate the
+share who used at least one source per category. Asterisks denote
+significant differences between physicians (MDs) and nurses (RNs) after
+Holm correction for multiple comparisons (*** p &lt; 0.001, ** p &lt;
+0.01, * p &lt; 0.05).</p>
+<p><img src="results/usage_and_quality.png" alt="Adoption Patterns – Clinician Ratings of Information Access and Reliability" loading="lazy" width="120%" style="display: block; margin: auto;"></p>
+</div>
+<div id="overlap-in-innovation-implementation" class="section level2" number="5.3">
+<h2><span class="header-section-number">5.3</span> Overlap in Innovation
+Implementation</h2>
+<p>Venn diagram showing the number and percentage of clinicians with
+discretion in decision-making who reported implementing PPE reuse,
+high-flow oxygen (HFO), and ivermectin (IV) during the early COVID-19
+pandemic. Overlapping regions indicate clinicians who implemented more
+than one innovation. Counts and percentages are displayed within each
+region. Bold labels identify the three innovation categories.</p>
+<p><img src="results/implementation_venn.png" alt="Adoption Patterns – Overlap in Innovation Implementation" loading="lazy" width="60%" style="display: block; margin: auto;"></p>
+</div>
+</div>
+<div id="logistic-results" class="section level1 tabset" number="6">
+<h1><span class="header-section-number">6</span> Logistic
+Results</h1>
+<div id="ppe-reuse" class="section level2" number="6.1">
+<h2><span class="header-section-number">6.1</span> PPE Reuse</h2>
+<div id="gxlsguhzxb" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
+<style>#gxlsguhzxb table {
+font-family: system-ui, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
+-webkit-font-smoothing: antialiased;
+-moz-osx-font-smoothing: grayscale;
+}
+#gxlsguhzxb thead, #gxlsguhzxb tbody, #gxlsguhzxb tfoot, #gxlsguhzxb tr, #gxlsguhzxb td, #gxlsguhzxb th {
+border-style: none;
+}
+#gxlsguhzxb p {
+margin: 0;
+padding: 0;
+}
+#gxlsguhzxb .gt_table {
+display: table;
+border-collapse: collapse;
+line-height: normal;
+margin-left: auto;
+margin-right: auto;
+color: #333333;
+font-size: 12px;
+font-weight: normal;
+font-style: normal;
+background-color: #FFFFFF;
+width: auto;
+border-top-style: solid;
+border-top-width: 2px;
+border-top-color: #A8A8A8;
+border-right-style: none;
+border-right-width: 2px;
+border-right-color: #D3D3D3;
+border-bottom-style: solid;
+border-bottom-width: 2px;
+border-bottom-color: #A8A8A8;
+border-left-style: none;
+border-left-width: 2px;
+border-left-color: #D3D3D3;
+}
+#gxlsguhzxb .gt_caption {
+padding-top: 4px;
+padding-bottom: 4px;
+}
+#gxlsguhzxb .gt_title {
+color: #333333;
+font-size: 125%;
+font-weight: initial;
+padding-top: 4px;
+padding-bottom: 4px;
+padding-left: 5px;
+padding-right: 5px;
+border-bottom-color: #FFFFFF;
+border-bottom-width: 0;
+}
+#gxlsguhzxb .gt_subtitle {
+color: #333333;
+font-size: 85%;
+font-weight: initial;
+padding-top: 3px;
+padding-bottom: 5px;
+padding-left: 5px;
+padding-right: 5px;
+border-top-color: #FFFFFF;
+border-top-width: 0;
+}
+#gxlsguhzxb .gt_heading {
+background-color: #FFFFFF;
+text-align: center;
+border-bottom-color: #FFFFFF;
+border-left-style: none;
+border-left-width: 1px;
+border-left-color: #D3D3D3;
+border-right-style: none;
+border-right-width: 1px;
+border-right-color: #D3D3D3;
+}
+#gxlsguhzxb .gt_bottom_border {
+border-bottom-style: solid;
+border-bottom-width: 2px;
+border-bottom-color: #D3D3D3;
+}
+#gxlsguhzxb .gt_col_headings {
+border-top-style: solid;
+border-top-width: 2px;
+border-top-color: #D3D3D3;
+border-bottom-style: solid;
+border-bottom-width: 2px;
+border-bottom-color: #D3D3D3;
+border-left-style: none;
+border-left-width: 1px;
+border-left-color: #D3D3D3;
+border-right-style: none;
+border-right-width: 1px;
+border-right-color: #D3D3D3;
+}
+#gxlsguhzxb .gt_col_heading {
+color: #333333;
+background-color: #FFFFFF;
+font-size: 100%;
+font-weight: normal;
+text-transform: inherit;
+border-left-style: none;
+border-left-width: 1px;
+border-left-color: #D3D3D3;
+border-right-style: none;
+border-right-width: 1px;
+border-right-color: #D3D3D3;
+vertical-align: bottom;
+padding-top: 5px;
+padding-bottom: 6px;
+padding-left: 5px;
+padding-right: 5px;
+overflow-x: hidden;
+}
+#gxlsguhzxb .gt_column_spanner_outer {
+color: #333333;
+background-color: #FFFFFF;
+font-size: 100%;
+font-weight: normal;
+text-transform: inherit;
+padding-top: 0;
+padding-bottom: 0;
+padding-left: 4px;
+padding-right: 4px;
+}
+#gxlsguhzxb .gt_column_spanner_outer:first-child {
+padding-left: 0;
+}
+#gxlsguhzxb .gt_column_spanner_outer:last-child {
+padding-right: 0;
+}
+#gxlsguhzxb .gt_column_spanner {
+border-bottom-style: solid;
+border-bottom-width: 2px;
+border-bottom-color: #D3D3D3;
+vertical-align: bottom;
+padding-top: 5px;
+padding-bottom: 5px;
+overflow-x: hidden;
+display: inline-block;
+width: 100%;
+}
+#gxlsguhzxb .gt_spanner_row {
+border-bottom-style: hidden;
+}
+#gxlsguhzxb .gt_group_heading {
+padding-top: 8px;
+padding-bottom: 8px;
+padding-left: 5px;
+padding-right: 5px;
+color: #333333;
+background-color: #FFFFFF;
+font-size: 100%;
+font-weight: initial;
+text-transform: inherit;
+border-top-style: solid;
+border-top-width: 2px;
+border-top-color: #D3D3D3;
+border-bottom-style: solid;
+border-bottom-width: 2px;
+border-bottom-color: #D3D3D3;
+border-left-style: none;
+border-left-width: 1px;
+border-left-color: #D3D3D3;
+border-right-style: none;
+border-right-width: 1px;
+border-right-color: #D3D3D3;
+vertical-align: middle;
+text-align: left;
+}
+#gxlsguhzxb .gt_empty_group_heading {
+padding: 0.5px;
+color: #333333;
+background-color: #FFFFFF;
+font-size: 100%;
+font-weight: initial;
+border-top-style: solid;
+border-top-width: 2px;
+border-top-color: #D3D3D3;
+border-bottom-style: solid;
+border-bottom-width: 2px;
+border-bottom-color: #D3D3D3;
+vertical-align: middle;
+}
+#gxlsguhzxb .gt_from_md > :first-child {
+margin-top: 0;
+}
+#gxlsguhzxb .gt_from_md > :last-child {
+margin-bottom: 0;
+}
+#gxlsguhzxb .gt_row {
+padding-top: 8px;
+padding-bottom: 8px;
+padding-left: 5px;
+padding-right: 5px;
+margin: 10px;
+border-top-style: solid;
+border-top-width: 1px;
+border-top-color: #D3D3D3;
+border-left-style: none;
+border-left-width: 1px;
+border-left-color: #D3D3D3;
+border-right-style: none;
+border-right-width: 1px;
+border-right-color: #D3D3D3;
+vertical-align: middle;
+overflow-x: hidden;
+}
+#gxlsguhzxb .gt_stub {
+color: #333333;
+background-color: #FFFFFF;
+font-size: 100%;
+font-weight: initial;
+text-transform: inherit;
+border-right-style: solid;
+border-right-width: 2px;
+border-right-color: #D3D3D3;
+padding-left: 5px;
+padding-right: 5px;
+}
+#gxlsguhzxb .gt_stub_row_group {
+color: #333333;
+background-color: #FFFFFF;
+font-size: 100%;
+font-weight: initial;
+text-transform: inherit;
+border-right-style: solid;
+border-right-width: 2px;
+border-right-color: #D3D3D3;
+padding-left: 5px;
+padding-right: 5px;
+vertical-align: top;
+}
+#gxlsguhzxb .gt_row_group_first td {
+border-top-width: 2px;
+}
+#gxlsguhzxb .gt_row_group_first th {
+border-top-width: 2px;
+}
+#gxlsguhzxb .gt_summary_row {
+color: #333333;
+background-color: #FFFFFF;
+text-transform: inherit;
+padding-top: 8px;
+padding-bottom: 8px;
+padding-left: 5px;
+padding-right: 5px;
+}
+#gxlsguhzxb .gt_first_summary_row {
+border-top-style: solid;
+border-top-color: #D3D3D3;
+}
+#gxlsguhzxb .gt_first_summary_row.thick {
+border-top-width: 2px;
+}
+#gxlsguhzxb .gt_last_summary_row {
+padding-top: 8px;
+padding-bottom: 8px;
+padding-left: 5px;
+padding-right: 5px;
+border-bottom-style: solid;
+border-bottom-width: 2px;
+border-bottom-color: #D3D3D3;
+}
+#gxlsguhzxb .gt_grand_summary_row {
+color: #333333;
+background-color: #FFFFFF;
+text-transform: inherit;
+padding-top: 8px;
+padding-bottom: 8px;
+padding-left: 5px;
+padding-right: 5px;
+}
+#gxlsguhzxb .gt_first_grand_summary_row {
+padding-top: 8px;
+padding-bottom: 8px;
+padding-left: 5px;
+padding-right: 5px;
+border-top-style: double;
+border-top-width: 6px;
+border-top-color: #D3D3D3;
+}
+#gxlsguhzxb .gt_last_grand_summary_row_top {
+padding-top: 8px;
+padding-bottom: 8px;
+padding-left: 5px;
+padding-right: 5px;
+border-bottom-style: double;
+border-bottom-width: 6px;
+border-bottom-color: #D3D3D3;
+}
+#gxlsguhzxb .gt_striped {
+background-color: rgba(128, 128, 128, 0.05);
+}
+#gxlsguhzxb .gt_table_body {
+border-top-style: solid;
+border-top-width: 2px;
+border-top-color: #D3D3D3;
+border-bottom-style: solid;
+border-bottom-width: 2px;
+border-bottom-color: #D3D3D3;
+}
+#gxlsguhzxb .gt_footnotes {
+color: #333333;
+background-color: #FFFFFF;
+border-bottom-style: none;
+border-bottom-width: 2px;
+border-bottom-color: #D3D3D3;
+border-left-style: none;
+border-left-width: 2px;
+border-left-color: #D3D3D3;
+border-right-style: none;
+border-right-width: 2px;
+border-right-color: #D3D3D3;
+}
+#gxlsguhzxb .gt_footnote {
+margin: 0px;
+font-size: 90%;
+padding-top: 4px;
+padding-bottom: 4px;
+padding-left: 5px;
+padding-right: 5px;
+}
+#gxlsguhzxb .gt_sourcenotes {
+color: #333333;
+background-color: #FFFFFF;
+border-bottom-style: none;
+border-bottom-width: 2px;
+border-bottom-color: #D3D3D3;
+border-left-style: none;
+border-left-width: 2px;
+border-left-color: #D3D3D3;
+border-right-style: none;
+border-right-width: 2px;
+border-right-color: #D3D3D3;
+}
+#gxlsguhzxb .gt_sourcenote {
+font-size: 90%;
+padding-top: 4px;
+padding-bottom: 4px;
+padding-left: 5px;
+padding-right: 5px;
+}
+#gxlsguhzxb .gt_left {
+text-align: left;
+}
+#gxlsguhzxb .gt_center {
+text-align: center;
+}
+#gxlsguhzxb .gt_right {
+text-align: right;
+font-variant-numeric: tabular-nums;
+}
+#gxlsguhzxb .gt_font_normal {
+font-weight: normal;
+}
+#gxlsguhzxb .gt_font_bold {
+font-weight: bold;
+}
+#gxlsguhzxb .gt_font_italic {
+font-style: italic;
+}
+#gxlsguhzxb .gt_super {
+font-size: 65%;
+}
+#gxlsguhzxb .gt_footnote_marks {
+font-size: 75%;
+vertical-align: 0.4em;
+position: initial;
+}
+#gxlsguhzxb .gt_asterisk {
+font-size: 100%;
+vertical-align: 0;
+}
+#gxlsguhzxb .gt_indent_1 {
+text-indent: 5px;
+}
+#gxlsguhzxb .gt_indent_2 {
+text-indent: 10px;
+}
+#gxlsguhzxb .gt_indent_3 {
+text-indent: 15px;
+}
+#gxlsguhzxb .gt_indent_4 {
+text-indent: 20px;
+}
+#gxlsguhzxb .gt_indent_5 {
+text-indent: 25px;
+}
+#gxlsguhzxb .katex-display {
+display: inline-flex !important;
+margin-bottom: 0.75em !important;
+}
+#gxlsguhzxb div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
+height: 0px !important;
+}
+</style>
+<table class="gt_table" data-quarto-disable-processing="false" data-quarto-bootstrap="false">
+  <thead>
+    <tr class="gt_heading">
+      <td colspan="6" class="gt_heading gt_title gt_font_normal gt_bottom_border" style>Adjusted Odds Ratios (all)</td>
+    </tr>
+    
+    <tr class="gt_col_headings">
+      <th class="gt_col_heading gt_columns_bottom_border gt_center" rowspan="1" colspan="1" scope="col" id="Predictor">Predictor</th>
+      <th class="gt_col_heading gt_columns_bottom_border gt_right" rowspan="1" colspan="1" scope="col" id="OR">OR</th>
+      <th class="gt_col_heading gt_columns_bottom_border gt_right" rowspan="1" colspan="1" scope="col" id="a95%-CI-(Lower)">95% CI (Lower)</th>
+      <th class="gt_col_heading gt_columns_bottom_border gt_right" rowspan="1" colspan="1" scope="col" id="a95%-CI-(Upper)">95% CI (Upper)</th>
+      <th class="gt_col_heading gt_columns_bottom_border gt_right" rowspan="1" colspan="1" scope="col" id="P-value">P-value</th>
+      <th class="gt_col_heading gt_columns_bottom_border gt_right" rowspan="1" colspan="1" scope="col" id="OR-(Label)">OR (Label)</th>
+    </tr>
+  </thead>
+  <tbody class="gt_table_body">
+    <tr><td headers="Predictor" class="gt_row gt_center">Professional Networks</td>
+<td headers="OR" class="gt_row gt_right">0.956</td>
+<td headers="95% CI (Lower)" class="gt_row gt_right">0.530</td>
+<td headers="95% CI (Upper)" class="gt_row gt_right">1.709</td>
+<td headers="P-value" class="gt_row gt_right">0.880</td>
+<td headers="OR (Label)" class="gt_row gt_right">0.96</td></tr>
+    <tr><td headers="Predictor" class="gt_row gt_center gt_striped">News and Social Media</td>
+<td headers="OR" class="gt_row gt_right gt_striped">2.001</td>
+<td headers="95% CI (Lower)" class="gt_row gt_right gt_striped">1.235</td>
+<td headers="95% CI (Upper)" class="gt_row gt_right gt_striped">3.394</td>
+<td headers="P-value" class="gt_row gt_right gt_striped">0.007</td>
+<td headers="OR (Label)" class="gt_row gt_right gt_striped">2.00**</td></tr>
+    <tr><td headers="Predictor" class="gt_row gt_center">Academic Publications</td>
+<td headers="OR" class="gt_row gt_right">1.516</td>
+<td headers="95% CI (Lower)" class="gt_row gt_right">0.833</td>
+<td headers="95% CI (Upper)" class="gt_row gt_right">2.807</td>
+<td headers="P-value" class="gt_row gt_right">0.178</td>
+<td headers="OR (Label)" class="gt_row gt_right">1.52</td></tr>
+    <tr><td headers="Predictor" class="gt_row gt_center gt_striped">Blogs and Podcasts</td>
+<td headers="OR" class="gt_row gt_right gt_striped">0.571</td>
+<td headers="95% CI (Lower)" class="gt_row gt_right gt_striped">0.330</td>
+<td headers="95% CI (Upper)" class="gt_row gt_right gt_striped">0.976</td>
+<td headers="P-value" class="gt_row gt_right gt_striped">0.042</td>
+<td headers="OR (Label)" class="gt_row gt_right gt_striped">0.57*</td></tr>
+    <tr><td headers="Predictor" class="gt_row gt_center">Age</td>
+<td headers="OR" class="gt_row gt_right">0.981</td>
+<td headers="95% CI (Lower)" class="gt_row gt_right">0.953</td>
+<td headers="95% CI (Upper)" class="gt_row gt_right">1.010</td>
+<td headers="P-value" class="gt_row gt_right">0.193</td>
+<td headers="OR (Label)" class="gt_row gt_right">0.98</td></tr>
+    <tr><td headers="Predictor" class="gt_row gt_center gt_striped">Female (vs. Male)</td>
+<td headers="OR" class="gt_row gt_right gt_striped">1.388</td>
+<td headers="95% CI (Lower)" class="gt_row gt_right gt_striped">0.645</td>
+<td headers="95% CI (Upper)" class="gt_row gt_right gt_striped">3.092</td>
+<td headers="P-value" class="gt_row gt_right gt_striped">0.411</td>
+<td headers="OR (Label)" class="gt_row gt_right gt_striped">1.39</td></tr>
+    <tr><td headers="Predictor" class="gt_row gt_center">Other or Unknown Gender (vs. Male)</td>
+<td headers="OR" class="gt_row gt_right">0.444</td>
+<td headers="95% CI (Lower)" class="gt_row gt_right">0.044</td>
+<td headers="95% CI (Upper)" class="gt_row gt_right">10.250</td>
+<td headers="P-value" class="gt_row gt_right">0.523</td>
+<td headers="OR (Label)" class="gt_row gt_right">0.44</td></tr>
+    <tr><td headers="Predictor" class="gt_row gt_center gt_striped">Suburban (vs. Urban)</td>
+<td headers="OR" class="gt_row gt_right gt_striped">0.387</td>
+<td headers="95% CI (Lower)" class="gt_row gt_right gt_striped">0.152</td>
+<td headers="95% CI (Upper)" class="gt_row gt_right gt_striped">1.095</td>
+<td headers="P-value" class="gt_row gt_right gt_striped">0.057</td>
+<td headers="OR (Label)" class="gt_row gt_right gt_striped">0.39+</td></tr>
+    <tr><td headers="Predictor" class="gt_row gt_center">Exurban/Rural (vs. Urban)</td>
+<td headers="OR" class="gt_row gt_right">1.233</td>
+<td headers="95% CI (Lower)" class="gt_row gt_right">0.519</td>
+<td headers="95% CI (Upper)" class="gt_row gt_right">3.303</td>
+<td headers="P-value" class="gt_row gt_right">0.654</td>
+<td headers="OR (Label)" class="gt_row gt_right">1.23</td></tr>
+    <tr><td headers="Predictor" class="gt_row gt_center gt_striped">Perceived Flexibility</td>
+<td headers="OR" class="gt_row gt_right gt_striped">0.068</td>
+<td headers="95% CI (Lower)" class="gt_row gt_right gt_striped">0.023</td>
+<td headers="95% CI (Upper)" class="gt_row gt_right gt_striped">0.194</td>
+<td headers="P-value" class="gt_row gt_right gt_striped">0.000</td>
+<td headers="OR (Label)" class="gt_row gt_right gt_striped">0.07***</td></tr>
+    <tr><td headers="Predictor" class="gt_row gt_center">Physician (vs. Nurse)</td>
+<td headers="OR" class="gt_row gt_right">1.732</td>
+<td headers="95% CI (Lower)" class="gt_row gt_right">0.685</td>
+<td headers="95% CI (Upper)" class="gt_row gt_right">4.301</td>
+<td headers="P-value" class="gt_row gt_right">0.238</td>
+<td headers="OR (Label)" class="gt_row gt_right">1.73</td></tr>
+    <tr><td headers="Predictor" class="gt_row gt_center gt_striped">Physician x Flexibility</td>
+<td headers="OR" class="gt_row gt_right gt_striped">4.376</td>
+<td headers="95% CI (Lower)" class="gt_row gt_right gt_striped">1.208</td>
+<td headers="95% CI (Upper)" class="gt_row gt_right gt_striped">16.429</td>
+<td headers="P-value" class="gt_row gt_right gt_striped">0.026</td>
+<td headers="OR (Label)" class="gt_row gt_right gt_striped">4.38*</td></tr>
+  </tbody>
+  
+  
+</table>
+</div>
+</div>
+<div id="high-flow-oxygen" class="section level2" number="6.2">
+<h2><span class="header-section-number">6.2</span> High Flow Oxygen</h2>
+<div id="pcxqfuhqcd" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
+<style>#pcxqfuhqcd table {
+font-family: system-ui, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
+-webkit-font-smoothing: antialiased;
+-moz-osx-font-smoothing: grayscale;
+}
+#pcxqfuhqcd thead, #pcxqfuhqcd tbody, #pcxqfuhqcd tfoot, #pcxqfuhqcd tr, #pcxqfuhqcd td, #pcxqfuhqcd th {
+border-style: none;
+}
+#pcxqfuhqcd p {
+margin: 0;
+padding: 0;
+}
+#pcxqfuhqcd .gt_table {
+display: table;
+border-collapse: collapse;
+line-height: normal;
+margin-left: auto;
+margin-right: auto;
+color: #333333;
+font-size: 12px;
+font-weight: normal;
+font-style: normal;
+background-color: #FFFFFF;
+width: auto;
+border-top-style: solid;
+border-top-width: 2px;
+border-top-color: #A8A8A8;
+border-right-style: none;
+border-right-width: 2px;
+border-right-color: #D3D3D3;
+border-bottom-style: solid;
+border-bottom-width: 2px;
+border-bottom-color: #A8A8A8;
+border-left-style: none;
+border-left-width: 2px;
+border-left-color: #D3D3D3;
+}
+#pcxqfuhqcd .gt_caption {
+padding-top: 4px;
+padding-bottom: 4px;
+}
+#pcxqfuhqcd .gt_title {
+color: #333333;
+font-size: 125%;
+font-weight: initial;
+padding-top: 4px;
+padding-bottom: 4px;
+padding-left: 5px;
+padding-right: 5px;
+border-bottom-color: #FFFFFF;
+border-bottom-width: 0;
+}
+#pcxqfuhqcd .gt_subtitle {
+color: #333333;
+font-size: 85%;
+font-weight: initial;
+padding-top: 3px;
+padding-bottom: 5px;
+padding-left: 5px;
+padding-right: 5px;
+border-top-color: #FFFFFF;
+border-top-width: 0;
+}
+#pcxqfuhqcd .gt_heading {
+background-color: #FFFFFF;
+text-align: center;
+border-bottom-color: #FFFFFF;
+border-left-style: none;
+border-left-width: 1px;
+border-left-color: #D3D3D3;
+border-right-style: none;
+border-right-width: 1px;
+border-right-color: #D3D3D3;
+}
+#pcxqfuhqcd .gt_bottom_border {
+border-bottom-style: solid;
+border-bottom-width: 2px;
+border-bottom-color: #D3D3D3;
+}
+#pcxqfuhqcd .gt_col_headings {
+border-top-style: solid;
+border-top-width: 2px;
+border-top-color: #D3D3D3;
+border-bottom-style: solid;
+border-bottom-width: 2px;
+border-bottom-color: #D3D3D3;
+border-left-style: none;
+border-left-width: 1px;
+border-left-color: #D3D3D3;
+border-right-style: none;
+border-right-width: 1px;
+border-right-color: #D3D3D3;
+}
+#pcxqfuhqcd .gt_col_heading {
+color: #333333;
+background-color: #FFFFFF;
+font-size: 100%;
+font-weight: normal;
+text-transform: inherit;
+border-left-style: none;
+border-left-width: 1px;
+border-left-color: #D3D3D3;
+border-right-style: none;
+border-right-width: 1px;
+border-right-color: #D3D3D3;
+vertical-align: bottom;
+padding-top: 5px;
+padding-bottom: 6px;
+padding-left: 5px;
+padding-right: 5px;
+overflow-x: hidden;
+}
+#pcxqfuhqcd .gt_column_spanner_outer {
+color: #333333;
+background-color: #FFFFFF;
+font-size: 100%;
+font-weight: normal;
+text-transform: inherit;
+padding-top: 0;
+padding-bottom: 0;
+padding-left: 4px;
+padding-right: 4px;
+}
+#pcxqfuhqcd .gt_column_spanner_outer:first-child {
+padding-left: 0;
+}
+#pcxqfuhqcd .gt_column_spanner_outer:last-child {
+padding-right: 0;
+}
+#pcxqfuhqcd .gt_column_spanner {
+border-bottom-style: solid;
+border-bottom-width: 2px;
+border-bottom-color: #D3D3D3;
+vertical-align: bottom;
+padding-top: 5px;
+padding-bottom: 5px;
+overflow-x: hidden;
+display: inline-block;
+width: 100%;
+}
+#pcxqfuhqcd .gt_spanner_row {
+border-bottom-style: hidden;
+}
+#pcxqfuhqcd .gt_group_heading {
+padding-top: 8px;
+padding-bottom: 8px;
+padding-left: 5px;
+padding-right: 5px;
+color: #333333;
+background-color: #FFFFFF;
+font-size: 100%;
+font-weight: initial;
+text-transform: inherit;
+border-top-style: solid;
+border-top-width: 2px;
+border-top-color: #D3D3D3;
+border-bottom-style: solid;
+border-bottom-width: 2px;
+border-bottom-color: #D3D3D3;
+border-left-style: none;
+border-left-width: 1px;
+border-left-color: #D3D3D3;
+border-right-style: none;
+border-right-width: 1px;
+border-right-color: #D3D3D3;
+vertical-align: middle;
+text-align: left;
+}
+#pcxqfuhqcd .gt_empty_group_heading {
+padding: 0.5px;
+color: #333333;
+background-color: #FFFFFF;
+font-size: 100%;
+font-weight: initial;
+border-top-style: solid;
+border-top-width: 2px;
+border-top-color: #D3D3D3;
+border-bottom-style: solid;
+border-bottom-width: 2px;
+border-bottom-color: #D3D3D3;
+vertical-align: middle;
+}
+#pcxqfuhqcd .gt_from_md > :first-child {
+margin-top: 0;
+}
+#pcxqfuhqcd .gt_from_md > :last-child {
+margin-bottom: 0;
+}
+#pcxqfuhqcd .gt_row {
+padding-top: 8px;
+padding-bottom: 8px;
+padding-left: 5px;
+padding-right: 5px;
+margin: 10px;
+border-top-style: solid;
+border-top-width: 1px;
+border-top-color: #D3D3D3;
+border-left-style: none;
+border-left-width: 1px;
+border-left-color: #D3D3D3;
+border-right-style: none;
+border-right-width: 1px;
+border-right-color: #D3D3D3;
+vertical-align: middle;
+overflow-x: hidden;
+}
+#pcxqfuhqcd .gt_stub {
+color: #333333;
+background-color: #FFFFFF;
+font-size: 100%;
+font-weight: initial;
+text-transform: inherit;
+border-right-style: solid;
+border-right-width: 2px;
+border-right-color: #D3D3D3;
+padding-left: 5px;
+padding-right: 5px;
+}
+#pcxqfuhqcd .gt_stub_row_group {
+color: #333333;
+background-color: #FFFFFF;
+font-size: 100%;
+font-weight: initial;
+text-transform: inherit;
+border-right-style: solid;
+border-right-width: 2px;
+border-right-color: #D3D3D3;
+padding-left: 5px;
+padding-right: 5px;
+vertical-align: top;
+}
+#pcxqfuhqcd .gt_row_group_first td {
+border-top-width: 2px;
+}
+#pcxqfuhqcd .gt_row_group_first th {
+border-top-width: 2px;
+}
+#pcxqfuhqcd .gt_summary_row {
+color: #333333;
+background-color: #FFFFFF;
+text-transform: inherit;
+padding-top: 8px;
+padding-bottom: 8px;
+padding-left: 5px;
+padding-right: 5px;
+}
+#pcxqfuhqcd .gt_first_summary_row {
+border-top-style: solid;
+border-top-color: #D3D3D3;
+}
+#pcxqfuhqcd .gt_first_summary_row.thick {
+border-top-width: 2px;
+}
+#pcxqfuhqcd .gt_last_summary_row {
+padding-top: 8px;
+padding-bottom: 8px;
+padding-left: 5px;
+padding-right: 5px;
+border-bottom-style: solid;
+border-bottom-width: 2px;
+border-bottom-color: #D3D3D3;
+}
+#pcxqfuhqcd .gt_grand_summary_row {
+color: #333333;
+background-color: #FFFFFF;
+text-transform: inherit;
+padding-top: 8px;
+padding-bottom: 8px;
+padding-left: 5px;
+padding-right: 5px;
+}
+#pcxqfuhqcd .gt_first_grand_summary_row {
+padding-top: 8px;
+padding-bottom: 8px;
+padding-left: 5px;
+padding-right: 5px;
+border-top-style: double;
+border-top-width: 6px;
+border-top-color: #D3D3D3;
+}
+#pcxqfuhqcd .gt_last_grand_summary_row_top {
+padding-top: 8px;
+padding-bottom: 8px;
+padding-left: 5px;
+padding-right: 5px;
+border-bottom-style: double;
+border-bottom-width: 6px;
+border-bottom-color: #D3D3D3;
+}
+#pcxqfuhqcd .gt_striped {
+background-color: rgba(128, 128, 128, 0.05);
+}
+#pcxqfuhqcd .gt_table_body {
+border-top-style: solid;
+border-top-width: 2px;
+border-top-color: #D3D3D3;
+border-bottom-style: solid;
+border-bottom-width: 2px;
+border-bottom-color: #D3D3D3;
+}
+#pcxqfuhqcd .gt_footnotes {
+color: #333333;
+background-color: #FFFFFF;
+border-bottom-style: none;
+border-bottom-width: 2px;
+border-bottom-color: #D3D3D3;
+border-left-style: none;
+border-left-width: 2px;
+border-left-color: #D3D3D3;
+border-right-style: none;
+border-right-width: 2px;
+border-right-color: #D3D3D3;
+}
+#pcxqfuhqcd .gt_footnote {
+margin: 0px;
+font-size: 90%;
+padding-top: 4px;
+padding-bottom: 4px;
+padding-left: 5px;
+padding-right: 5px;
+}
+#pcxqfuhqcd .gt_sourcenotes {
+color: #333333;
+background-color: #FFFFFF;
+border-bottom-style: none;
+border-bottom-width: 2px;
+border-bottom-color: #D3D3D3;
+border-left-style: none;
+border-left-width: 2px;
+border-left-color: #D3D3D3;
+border-right-style: none;
+border-right-width: 2px;
+border-right-color: #D3D3D3;
+}
+#pcxqfuhqcd .gt_sourcenote {
+font-size: 90%;
+padding-top: 4px;
+padding-bottom: 4px;
+padding-left: 5px;
+padding-right: 5px;
+}
+#pcxqfuhqcd .gt_left {
+text-align: left;
+}
+#pcxqfuhqcd .gt_center {
+text-align: center;
+}
+#pcxqfuhqcd .gt_right {
+text-align: right;
+font-variant-numeric: tabular-nums;
+}
+#pcxqfuhqcd .gt_font_normal {
+font-weight: normal;
+}
+#pcxqfuhqcd .gt_font_bold {
+font-weight: bold;
+}
+#pcxqfuhqcd .gt_font_italic {
+font-style: italic;
+}
+#pcxqfuhqcd .gt_super {
+font-size: 65%;
+}
+#pcxqfuhqcd .gt_footnote_marks {
+font-size: 75%;
+vertical-align: 0.4em;
+position: initial;
+}
+#pcxqfuhqcd .gt_asterisk {
+font-size: 100%;
+vertical-align: 0;
+}
+#pcxqfuhqcd .gt_indent_1 {
+text-indent: 5px;
+}
+#pcxqfuhqcd .gt_indent_2 {
+text-indent: 10px;
+}
+#pcxqfuhqcd .gt_indent_3 {
+text-indent: 15px;
+}
+#pcxqfuhqcd .gt_indent_4 {
+text-indent: 20px;
+}
+#pcxqfuhqcd .gt_indent_5 {
+text-indent: 25px;
+}
+#pcxqfuhqcd .katex-display {
+display: inline-flex !important;
+margin-bottom: 0.75em !important;
+}
+#pcxqfuhqcd div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
+height: 0px !important;
+}
+</style>
+<table class="gt_table" data-quarto-disable-processing="false" data-quarto-bootstrap="false">
+  <thead>
+    <tr class="gt_heading">
+      <td colspan="6" class="gt_heading gt_title gt_font_normal gt_bottom_border" style>Adjusted Odds Ratios (all)</td>
+    </tr>
+    
+    <tr class="gt_col_headings">
+      <th class="gt_col_heading gt_columns_bottom_border gt_center" rowspan="1" colspan="1" scope="col" id="Predictor">Predictor</th>
+      <th class="gt_col_heading gt_columns_bottom_border gt_right" rowspan="1" colspan="1" scope="col" id="OR">OR</th>
+      <th class="gt_col_heading gt_columns_bottom_border gt_right" rowspan="1" colspan="1" scope="col" id="a95%-CI-(Lower)">95% CI (Lower)</th>
+      <th class="gt_col_heading gt_columns_bottom_border gt_right" rowspan="1" colspan="1" scope="col" id="a95%-CI-(Upper)">95% CI (Upper)</th>
+      <th class="gt_col_heading gt_columns_bottom_border gt_right" rowspan="1" colspan="1" scope="col" id="P-value">P-value</th>
+      <th class="gt_col_heading gt_columns_bottom_border gt_right" rowspan="1" colspan="1" scope="col" id="OR-(Label)">OR (Label)</th>
+    </tr>
+  </thead>
+  <tbody class="gt_table_body">
+    <tr><td headers="Predictor" class="gt_row gt_center">Professional Networks</td>
+<td headers="OR" class="gt_row gt_right">0.865</td>
+<td headers="95% CI (Lower)" class="gt_row gt_right">0.628</td>
+<td headers="95% CI (Upper)" class="gt_row gt_right">1.188</td>
+<td headers="P-value" class="gt_row gt_right">0.373</td>
+<td headers="OR (Label)" class="gt_row gt_right">0.87</td></tr>
+    <tr><td headers="Predictor" class="gt_row gt_center gt_striped">News and Social Media</td>
+<td headers="OR" class="gt_row gt_right gt_striped">1.112</td>
+<td headers="95% CI (Lower)" class="gt_row gt_right gt_striped">0.860</td>
+<td headers="95% CI (Upper)" class="gt_row gt_right gt_striped">1.452</td>
+<td headers="P-value" class="gt_row gt_right gt_striped">0.425</td>
+<td headers="OR (Label)" class="gt_row gt_right gt_striped">1.11</td></tr>
+    <tr><td headers="Predictor" class="gt_row gt_center">Academic Publications</td>
+<td headers="OR" class="gt_row gt_right">1.360</td>
+<td headers="95% CI (Lower)" class="gt_row gt_right">0.962</td>
+<td headers="95% CI (Upper)" class="gt_row gt_right">1.930</td>
+<td headers="P-value" class="gt_row gt_right">0.083</td>
+<td headers="OR (Label)" class="gt_row gt_right">1.36+</td></tr>
+    <tr><td headers="Predictor" class="gt_row gt_center gt_striped">Blogs and Podcasts</td>
+<td headers="OR" class="gt_row gt_right gt_striped">1.192</td>
+<td headers="95% CI (Lower)" class="gt_row gt_right gt_striped">0.876</td>
+<td headers="95% CI (Upper)" class="gt_row gt_right gt_striped">1.625</td>
+<td headers="P-value" class="gt_row gt_right gt_striped">0.264</td>
+<td headers="OR (Label)" class="gt_row gt_right gt_striped">1.19</td></tr>
+    <tr><td headers="Predictor" class="gt_row gt_center">Age</td>
+<td headers="OR" class="gt_row gt_right">0.997</td>
+<td headers="95% CI (Lower)" class="gt_row gt_right">0.981</td>
+<td headers="95% CI (Upper)" class="gt_row gt_right">1.014</td>
+<td headers="P-value" class="gt_row gt_right">0.753</td>
+<td headers="OR (Label)" class="gt_row gt_right">1.00</td></tr>
+    <tr><td headers="Predictor" class="gt_row gt_center gt_striped">Female (vs. Male)</td>
+<td headers="OR" class="gt_row gt_right gt_striped">1.001</td>
+<td headers="95% CI (Lower)" class="gt_row gt_right gt_striped">0.661</td>
+<td headers="95% CI (Upper)" class="gt_row gt_right gt_striped">1.513</td>
+<td headers="P-value" class="gt_row gt_right gt_striped">0.997</td>
+<td headers="OR (Label)" class="gt_row gt_right gt_striped">1.00</td></tr>
+    <tr><td headers="Predictor" class="gt_row gt_center">Other or Unknown Gender (vs. Male)</td>
+<td headers="OR" class="gt_row gt_right">1.146</td>
+<td headers="95% CI (Lower)" class="gt_row gt_right">0.364</td>
+<td headers="95% CI (Upper)" class="gt_row gt_right">5.097</td>
+<td headers="P-value" class="gt_row gt_right">0.835</td>
+<td headers="OR (Label)" class="gt_row gt_right">1.15</td></tr>
+    <tr><td headers="Predictor" class="gt_row gt_center gt_striped">Suburban (vs. Urban)</td>
+<td headers="OR" class="gt_row gt_right gt_striped">1.319</td>
+<td headers="95% CI (Lower)" class="gt_row gt_right gt_striped">0.726</td>
+<td headers="95% CI (Upper)" class="gt_row gt_right gt_striped">2.577</td>
+<td headers="P-value" class="gt_row gt_right gt_striped">0.388</td>
+<td headers="OR (Label)" class="gt_row gt_right gt_striped">1.32</td></tr>
+    <tr><td headers="Predictor" class="gt_row gt_center">Exurban/Rural (vs. Urban)</td>
+<td headers="OR" class="gt_row gt_right">1.090</td>
+<td headers="95% CI (Lower)" class="gt_row gt_right">0.667</td>
+<td headers="95% CI (Upper)" class="gt_row gt_right">1.851</td>
+<td headers="P-value" class="gt_row gt_right">0.740</td>
+<td headers="OR (Label)" class="gt_row gt_right">1.09</td></tr>
+    <tr><td headers="Predictor" class="gt_row gt_center gt_striped">Perceived Flexibility</td>
+<td headers="OR" class="gt_row gt_right gt_striped">1.222</td>
+<td headers="95% CI (Lower)" class="gt_row gt_right gt_striped">0.741</td>
+<td headers="95% CI (Upper)" class="gt_row gt_right gt_striped">2.065</td>
+<td headers="P-value" class="gt_row gt_right gt_striped">0.443</td>
+<td headers="OR (Label)" class="gt_row gt_right gt_striped">1.22</td></tr>
+    <tr><td headers="Predictor" class="gt_row gt_center">Physician (vs. Nurse)</td>
+<td headers="OR" class="gt_row gt_right">1.585</td>
+<td headers="95% CI (Lower)" class="gt_row gt_right">0.965</td>
+<td headers="95% CI (Upper)" class="gt_row gt_right">2.631</td>
+<td headers="P-value" class="gt_row gt_right">0.071</td>
+<td headers="OR (Label)" class="gt_row gt_right">1.58+</td></tr>
+    <tr><td headers="Predictor" class="gt_row gt_center gt_striped">Physician x Flexibility</td>
+<td headers="OR" class="gt_row gt_right gt_striped">1.582</td>
+<td headers="95% CI (Lower)" class="gt_row gt_right gt_striped">0.763</td>
+<td headers="95% CI (Upper)" class="gt_row gt_right gt_striped">3.252</td>
+<td headers="P-value" class="gt_row gt_right gt_striped">0.214</td>
+<td headers="OR (Label)" class="gt_row gt_right gt_striped">1.58</td></tr>
+  </tbody>
+  
+  
+</table>
+</div>
+</div>
+<div id="ivermectin" class="section level2" number="6.3">
+<h2><span class="header-section-number">6.3</span> Ivermectin</h2>
+<div id="mwiisegcoy" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
+<style>#mwiisegcoy table {
+font-family: system-ui, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
+-webkit-font-smoothing: antialiased;
+-moz-osx-font-smoothing: grayscale;
+}
+#mwiisegcoy thead, #mwiisegcoy tbody, #mwiisegcoy tfoot, #mwiisegcoy tr, #mwiisegcoy td, #mwiisegcoy th {
+border-style: none;
+}
+#mwiisegcoy p {
+margin: 0;
+padding: 0;
+}
+#mwiisegcoy .gt_table {
+display: table;
+border-collapse: collapse;
+line-height: normal;
+margin-left: auto;
+margin-right: auto;
+color: #333333;
+font-size: 12px;
+font-weight: normal;
+font-style: normal;
+background-color: #FFFFFF;
+width: auto;
+border-top-style: solid;
+border-top-width: 2px;
+border-top-color: #A8A8A8;
+border-right-style: none;
+border-right-width: 2px;
+border-right-color: #D3D3D3;
+border-bottom-style: solid;
+border-bottom-width: 2px;
+border-bottom-color: #A8A8A8;
+border-left-style: none;
+border-left-width: 2px;
+border-left-color: #D3D3D3;
+}
+#mwiisegcoy .gt_caption {
+padding-top: 4px;
+padding-bottom: 4px;
+}
+#mwiisegcoy .gt_title {
+color: #333333;
+font-size: 125%;
+font-weight: initial;
+padding-top: 4px;
+padding-bottom: 4px;
+padding-left: 5px;
+padding-right: 5px;
+border-bottom-color: #FFFFFF;
+border-bottom-width: 0;
+}
+#mwiisegcoy .gt_subtitle {
+color: #333333;
+font-size: 85%;
+font-weight: initial;
+padding-top: 3px;
+padding-bottom: 5px;
+padding-left: 5px;
+padding-right: 5px;
+border-top-color: #FFFFFF;
+border-top-width: 0;
+}
+#mwiisegcoy .gt_heading {
+background-color: #FFFFFF;
+text-align: center;
+border-bottom-color: #FFFFFF;
+border-left-style: none;
+border-left-width: 1px;
+border-left-color: #D3D3D3;
+border-right-style: none;
+border-right-width: 1px;
+border-right-color: #D3D3D3;
+}
+#mwiisegcoy .gt_bottom_border {
+border-bottom-style: solid;
+border-bottom-width: 2px;
+border-bottom-color: #D3D3D3;
+}
+#mwiisegcoy .gt_col_headings {
+border-top-style: solid;
+border-top-width: 2px;
+border-top-color: #D3D3D3;
+border-bottom-style: solid;
+border-bottom-width: 2px;
+border-bottom-color: #D3D3D3;
+border-left-style: none;
+border-left-width: 1px;
+border-left-color: #D3D3D3;
+border-right-style: none;
+border-right-width: 1px;
+border-right-color: #D3D3D3;
+}
+#mwiisegcoy .gt_col_heading {
+color: #333333;
+background-color: #FFFFFF;
+font-size: 100%;
+font-weight: normal;
+text-transform: inherit;
+border-left-style: none;
+border-left-width: 1px;
+border-left-color: #D3D3D3;
+border-right-style: none;
+border-right-width: 1px;
+border-right-color: #D3D3D3;
+vertical-align: bottom;
+padding-top: 5px;
+padding-bottom: 6px;
+padding-left: 5px;
+padding-right: 5px;
+overflow-x: hidden;
+}
+#mwiisegcoy .gt_column_spanner_outer {
+color: #333333;
+background-color: #FFFFFF;
+font-size: 100%;
+font-weight: normal;
+text-transform: inherit;
+padding-top: 0;
+padding-bottom: 0;
+padding-left: 4px;
+padding-right: 4px;
+}
+#mwiisegcoy .gt_column_spanner_outer:first-child {
+padding-left: 0;
+}
+#mwiisegcoy .gt_column_spanner_outer:last-child {
+padding-right: 0;
+}
+#mwiisegcoy .gt_column_spanner {
+border-bottom-style: solid;
+border-bottom-width: 2px;
+border-bottom-color: #D3D3D3;
+vertical-align: bottom;
+padding-top: 5px;
+padding-bottom: 5px;
+overflow-x: hidden;
+display: inline-block;
+width: 100%;
+}
+#mwiisegcoy .gt_spanner_row {
+border-bottom-style: hidden;
+}
+#mwiisegcoy .gt_group_heading {
+padding-top: 8px;
+padding-bottom: 8px;
+padding-left: 5px;
+padding-right: 5px;
+color: #333333;
+background-color: #FFFFFF;
+font-size: 100%;
+font-weight: initial;
+text-transform: inherit;
+border-top-style: solid;
+border-top-width: 2px;
+border-top-color: #D3D3D3;
+border-bottom-style: solid;
+border-bottom-width: 2px;
+border-bottom-color: #D3D3D3;
+border-left-style: none;
+border-left-width: 1px;
+border-left-color: #D3D3D3;
+border-right-style: none;
+border-right-width: 1px;
+border-right-color: #D3D3D3;
+vertical-align: middle;
+text-align: left;
+}
+#mwiisegcoy .gt_empty_group_heading {
+padding: 0.5px;
+color: #333333;
+background-color: #FFFFFF;
+font-size: 100%;
+font-weight: initial;
+border-top-style: solid;
+border-top-width: 2px;
+border-top-color: #D3D3D3;
+border-bottom-style: solid;
+border-bottom-width: 2px;
+border-bottom-color: #D3D3D3;
+vertical-align: middle;
+}
+#mwiisegcoy .gt_from_md > :first-child {
+margin-top: 0;
+}
+#mwiisegcoy .gt_from_md > :last-child {
+margin-bottom: 0;
+}
+#mwiisegcoy .gt_row {
+padding-top: 8px;
+padding-bottom: 8px;
+padding-left: 5px;
+padding-right: 5px;
+margin: 10px;
+border-top-style: solid;
+border-top-width: 1px;
+border-top-color: #D3D3D3;
+border-left-style: none;
+border-left-width: 1px;
+border-left-color: #D3D3D3;
+border-right-style: none;
+border-right-width: 1px;
+border-right-color: #D3D3D3;
+vertical-align: middle;
+overflow-x: hidden;
+}
+#mwiisegcoy .gt_stub {
+color: #333333;
+background-color: #FFFFFF;
+font-size: 100%;
+font-weight: initial;
+text-transform: inherit;
+border-right-style: solid;
+border-right-width: 2px;
+border-right-color: #D3D3D3;
+padding-left: 5px;
+padding-right: 5px;
+}
+#mwiisegcoy .gt_stub_row_group {
+color: #333333;
+background-color: #FFFFFF;
+font-size: 100%;
+font-weight: initial;
+text-transform: inherit;
+border-right-style: solid;
+border-right-width: 2px;
+border-right-color: #D3D3D3;
+padding-left: 5px;
+padding-right: 5px;
+vertical-align: top;
+}
+#mwiisegcoy .gt_row_group_first td {
+border-top-width: 2px;
+}
+#mwiisegcoy .gt_row_group_first th {
+border-top-width: 2px;
+}
+#mwiisegcoy .gt_summary_row {
+color: #333333;
+background-color: #FFFFFF;
+text-transform: inherit;
+padding-top: 8px;
+padding-bottom: 8px;
+padding-left: 5px;
+padding-right: 5px;
+}
+#mwiisegcoy .gt_first_summary_row {
+border-top-style: solid;
+border-top-color: #D3D3D3;
+}
+#mwiisegcoy .gt_first_summary_row.thick {
+border-top-width: 2px;
+}
+#mwiisegcoy .gt_last_summary_row {
+padding-top: 8px;
+padding-bottom: 8px;
+padding-left: 5px;
+padding-right: 5px;
+border-bottom-style: solid;
+border-bottom-width: 2px;
+border-bottom-color: #D3D3D3;
+}
+#mwiisegcoy .gt_grand_summary_row {
+color: #333333;
+background-color: #FFFFFF;
+text-transform: inherit;
+padding-top: 8px;
+padding-bottom: 8px;
+padding-left: 5px;
+padding-right: 5px;
+}
+#mwiisegcoy .gt_first_grand_summary_row {
+padding-top: 8px;
+padding-bottom: 8px;
+padding-left: 5px;
+padding-right: 5px;
+border-top-style: double;
+border-top-width: 6px;
+border-top-color: #D3D3D3;
+}
+#mwiisegcoy .gt_last_grand_summary_row_top {
+padding-top: 8px;
+padding-bottom: 8px;
+padding-left: 5px;
+padding-right: 5px;
+border-bottom-style: double;
+border-bottom-width: 6px;
+border-bottom-color: #D3D3D3;
+}
+#mwiisegcoy .gt_striped {
+background-color: rgba(128, 128, 128, 0.05);
+}
+#mwiisegcoy .gt_table_body {
+border-top-style: solid;
+border-top-width: 2px;
+border-top-color: #D3D3D3;
+border-bottom-style: solid;
+border-bottom-width: 2px;
+border-bottom-color: #D3D3D3;
+}
+#mwiisegcoy .gt_footnotes {
+color: #333333;
+background-color: #FFFFFF;
+border-bottom-style: none;
+border-bottom-width: 2px;
+border-bottom-color: #D3D3D3;
+border-left-style: none;
+border-left-width: 2px;
+border-left-color: #D3D3D3;
+border-right-style: none;
+border-right-width: 2px;
+border-right-color: #D3D3D3;
+}
+#mwiisegcoy .gt_footnote {
+margin: 0px;
+font-size: 90%;
+padding-top: 4px;
+padding-bottom: 4px;
+padding-left: 5px;
+padding-right: 5px;
+}
+#mwiisegcoy .gt_sourcenotes {
+color: #333333;
+background-color: #FFFFFF;
+border-bottom-style: none;
+border-bottom-width: 2px;
+border-bottom-color: #D3D3D3;
+border-left-style: none;
+border-left-width: 2px;
+border-left-color: #D3D3D3;
+border-right-style: none;
+border-right-width: 2px;
+border-right-color: #D3D3D3;
+}
+#mwiisegcoy .gt_sourcenote {
+font-size: 90%;
+padding-top: 4px;
+padding-bottom: 4px;
+padding-left: 5px;
+padding-right: 5px;
+}
+#mwiisegcoy .gt_left {
+text-align: left;
+}
+#mwiisegcoy .gt_center {
+text-align: center;
+}
+#mwiisegcoy .gt_right {
+text-align: right;
+font-variant-numeric: tabular-nums;
+}
+#mwiisegcoy .gt_font_normal {
+font-weight: normal;
+}
+#mwiisegcoy .gt_font_bold {
+font-weight: bold;
+}
+#mwiisegcoy .gt_font_italic {
+font-style: italic;
+}
+#mwiisegcoy .gt_super {
+font-size: 65%;
+}
+#mwiisegcoy .gt_footnote_marks {
+font-size: 75%;
+vertical-align: 0.4em;
+position: initial;
+}
+#mwiisegcoy .gt_asterisk {
+font-size: 100%;
+vertical-align: 0;
+}
+#mwiisegcoy .gt_indent_1 {
+text-indent: 5px;
+}
+#mwiisegcoy .gt_indent_2 {
+text-indent: 10px;
+}
+#mwiisegcoy .gt_indent_3 {
+text-indent: 15px;
+}
+#mwiisegcoy .gt_indent_4 {
+text-indent: 20px;
+}
+#mwiisegcoy .gt_indent_5 {
+text-indent: 25px;
+}
+#mwiisegcoy .katex-display {
+display: inline-flex !important;
+margin-bottom: 0.75em !important;
+}
+#mwiisegcoy div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
+height: 0px !important;
+}
+</style>
+<table class="gt_table" data-quarto-disable-processing="false" data-quarto-bootstrap="false">
+  <thead>
+    <tr class="gt_heading">
+      <td colspan="6" class="gt_heading gt_title gt_font_normal gt_bottom_border" style>Adjusted Odds Ratios (all)</td>
+    </tr>
+    
+    <tr class="gt_col_headings">
+      <th class="gt_col_heading gt_columns_bottom_border gt_center" rowspan="1" colspan="1" scope="col" id="Predictor">Predictor</th>
+      <th class="gt_col_heading gt_columns_bottom_border gt_right" rowspan="1" colspan="1" scope="col" id="OR">OR</th>
+      <th class="gt_col_heading gt_columns_bottom_border gt_right" rowspan="1" colspan="1" scope="col" id="a95%-CI-(Lower)">95% CI (Lower)</th>
+      <th class="gt_col_heading gt_columns_bottom_border gt_right" rowspan="1" colspan="1" scope="col" id="a95%-CI-(Upper)">95% CI (Upper)</th>
+      <th class="gt_col_heading gt_columns_bottom_border gt_right" rowspan="1" colspan="1" scope="col" id="P-value">P-value</th>
+      <th class="gt_col_heading gt_columns_bottom_border gt_right" rowspan="1" colspan="1" scope="col" id="OR-(Label)">OR (Label)</th>
+    </tr>
+  </thead>
+  <tbody class="gt_table_body">
+    <tr><td headers="Predictor" class="gt_row gt_center">Professional Networks</td>
+<td headers="OR" class="gt_row gt_right">0.551</td>
+<td headers="95% CI (Lower)" class="gt_row gt_right">0.316</td>
+<td headers="95% CI (Upper)" class="gt_row gt_right">0.959</td>
+<td headers="P-value" class="gt_row gt_right">0.035</td>
+<td headers="OR (Label)" class="gt_row gt_right">0.55*</td></tr>
+    <tr><td headers="Predictor" class="gt_row gt_center gt_striped">News and Social Media</td>
+<td headers="OR" class="gt_row gt_right gt_striped">1.501</td>
+<td headers="95% CI (Lower)" class="gt_row gt_right gt_striped">1.028</td>
+<td headers="95% CI (Upper)" class="gt_row gt_right gt_striped">2.170</td>
+<td headers="P-value" class="gt_row gt_right gt_striped">0.032</td>
+<td headers="OR (Label)" class="gt_row gt_right gt_striped">1.50*</td></tr>
+    <tr><td headers="Predictor" class="gt_row gt_center">Academic Publications</td>
+<td headers="OR" class="gt_row gt_right">1.623</td>
+<td headers="95% CI (Lower)" class="gt_row gt_right">0.896</td>
+<td headers="95% CI (Upper)" class="gt_row gt_right">2.975</td>
+<td headers="P-value" class="gt_row gt_right">0.113</td>
+<td headers="OR (Label)" class="gt_row gt_right">1.62</td></tr>
+    <tr><td headers="Predictor" class="gt_row gt_center gt_striped">Blogs and Podcasts</td>
+<td headers="OR" class="gt_row gt_right gt_striped">0.893</td>
+<td headers="95% CI (Lower)" class="gt_row gt_right gt_striped">0.533</td>
+<td headers="95% CI (Upper)" class="gt_row gt_right gt_striped">1.491</td>
+<td headers="P-value" class="gt_row gt_right gt_striped">0.666</td>
+<td headers="OR (Label)" class="gt_row gt_right gt_striped">0.89</td></tr>
+    <tr><td headers="Predictor" class="gt_row gt_center">Age</td>
+<td headers="OR" class="gt_row gt_right">1.018</td>
+<td headers="95% CI (Lower)" class="gt_row gt_right">0.990</td>
+<td headers="95% CI (Upper)" class="gt_row gt_right">1.047</td>
+<td headers="P-value" class="gt_row gt_right">0.208</td>
+<td headers="OR (Label)" class="gt_row gt_right">1.02</td></tr>
+    <tr><td headers="Predictor" class="gt_row gt_center gt_striped">Female (vs. Male)</td>
+<td headers="OR" class="gt_row gt_right gt_striped">1.384</td>
+<td headers="95% CI (Lower)" class="gt_row gt_right gt_striped">0.688</td>
+<td headers="95% CI (Upper)" class="gt_row gt_right gt_striped">2.778</td>
+<td headers="P-value" class="gt_row gt_right gt_striped">0.360</td>
+<td headers="OR (Label)" class="gt_row gt_right gt_striped">1.38</td></tr>
+    <tr><td headers="Predictor" class="gt_row gt_center">Other or Unknown Gender (vs. Male)</td>
+<td headers="OR" class="gt_row gt_right">1.575</td>
+<td headers="95% CI (Lower)" class="gt_row gt_right">0.080</td>
+<td headers="95% CI (Upper)" class="gt_row gt_right">9.852</td>
+<td headers="P-value" class="gt_row gt_right">0.684</td>
+<td headers="OR (Label)" class="gt_row gt_right">1.57</td></tr>
+    <tr><td headers="Predictor" class="gt_row gt_center gt_striped">Suburban (vs. Urban)</td>
+<td headers="OR" class="gt_row gt_right gt_striped">1.563</td>
+<td headers="95% CI (Lower)" class="gt_row gt_right gt_striped">0.594</td>
+<td headers="95% CI (Upper)" class="gt_row gt_right gt_striped">3.628</td>
+<td headers="P-value" class="gt_row gt_right gt_striped">0.327</td>
+<td headers="OR (Label)" class="gt_row gt_right gt_striped">1.56</td></tr>
+    <tr><td headers="Predictor" class="gt_row gt_center">Exurban/Rural (vs. Urban)</td>
+<td headers="OR" class="gt_row gt_right">1.319</td>
+<td headers="95% CI (Lower)" class="gt_row gt_right">0.582</td>
+<td headers="95% CI (Upper)" class="gt_row gt_right">2.786</td>
+<td headers="P-value" class="gt_row gt_right">0.485</td>
+<td headers="OR (Label)" class="gt_row gt_right">1.32</td></tr>
+    <tr><td headers="Predictor" class="gt_row gt_center gt_striped">Perceived Flexibility</td>
+<td headers="OR" class="gt_row gt_right gt_striped">0.339</td>
+<td headers="95% CI (Lower)" class="gt_row gt_right gt_striped">0.129</td>
+<td headers="95% CI (Upper)" class="gt_row gt_right gt_striped">0.816</td>
+<td headers="P-value" class="gt_row gt_right gt_striped">0.020</td>
+<td headers="OR (Label)" class="gt_row gt_right gt_striped">0.34*</td></tr>
+    <tr><td headers="Predictor" class="gt_row gt_center">Physician (vs. Nurse)</td>
+<td headers="OR" class="gt_row gt_right">0.307</td>
+<td headers="95% CI (Lower)" class="gt_row gt_right">0.124</td>
+<td headers="95% CI (Upper)" class="gt_row gt_right">0.738</td>
+<td headers="P-value" class="gt_row gt_right">0.009</td>
+<td headers="OR (Label)" class="gt_row gt_right">0.31**</td></tr>
+    <tr><td headers="Predictor" class="gt_row gt_center gt_striped">Physician x Flexibility</td>
+<td headers="OR" class="gt_row gt_right gt_striped">1.391</td>
+<td headers="95% CI (Lower)" class="gt_row gt_right gt_striped">0.426</td>
+<td headers="95% CI (Upper)" class="gt_row gt_right gt_striped">4.767</td>
+<td headers="P-value" class="gt_row gt_right gt_striped">0.590</td>
+<td headers="OR (Label)" class="gt_row gt_right gt_striped">1.39</td></tr>
+  </tbody>
+  
+  
+</table>
+</div>
+</div>
+</div>
+<div id="predictors-of-innovation-adoption-among-clinicians" class="section level1" number="7">
+<h1><span class="header-section-number">7</span> Predictors of
+Innovation Adoption among Clinicians</h1>
+<p>Forest plot showing adjusted odds ratios (aORs) and 95% confidence
+intervals for predictors of clinicians’ decisions to suggest or
+implement three COVID-19–related practices: PPE reuse, high-flow oxygen,
+and ivermectin. “Perceived Flexibility” reflects increased flexibility
+among nurses. “Physician (vs. Nurse) reflects the impact of being a
+physician rather than nurse among clinicians with some flexibility.
+“Physician × Flexibility” indicates whether the association between
+perceived flexibility and adoption differed for physicians compared with
+nurses. For PPE reuse, an aOR of 4.38 (&gt;1) shows that while greater
+flexibility reduced reuse for both groups, the drop was steeper for
+nurses than for physicians. Significance: *** p &lt; 0.001, ** p &lt;
+0.01, * p &lt; 0.05, † p &lt; 0.10.</p>
+<p><img src="results/forest.png" alt="Predictors of Innovation Adoption among Clinicians" loading="lazy" width="120%" style="display: block; margin: auto;"></p>
+</div>
+<div id="clinician-reported-justifications-for-implementing-covid-19-innovations" class="section level1" number="8">
+<h1><span class="header-section-number">8</span> Clinician-Reported
+Justifications for Implementing COVID-19 Innovations</h1>
+<p>Bar chart illustrating the percentage of clinicians with
+decision-making flexibility who cited each factor as influencing their
+decision to implement the innovation, grouped by adopters versus
+non-adopters. Significant differences indicate that adopters were more
+likely to cite the justification than non-adopters, with the exception
+that “Evidence from medical literature” was more commonly cited by those
+who did not suggest or prescribe ivermectin (76%) compared with those
+who did (59%) Asterisks indicate statistically significant differences
+between groups after multiple comparison correction (*** p &lt; 0.001,
+** p &lt; 0.01, * p &lt; 0.05).</p>
+<p><img src="results/justifications_for_adoption.png" alt="Clinician-Reported Justifications for Implementing COVID-19 Innovations" loading="lazy" width="1350"></p>
+</div>
+
+</main>
+</body>
+</html>

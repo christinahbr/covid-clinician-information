@@ -42,6 +42,8 @@ Please note that raw survey data are not publicly available due to confidentiali
 
 ## Outputs
 
+View the key figures and tables: [christinahbr.github.io/clinical-decisions](https://christinahbr.github.io/clinical-decisions/) (source: [index.html](index.html), images in [results/](results/)).
+
 Running the full pipeline will generate:
 * data/clean_data.rds (analysis-ready dataset)
 * results/table_one.docx (Table 1 demographics)
