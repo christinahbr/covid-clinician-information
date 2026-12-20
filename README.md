@@ -11,6 +11,8 @@ During the early COVID-19 pandemic, emergency clinicians had to make high-stakes
 
 ## Key findings
 
+The findings below, the website, and the figures in `results/` come from an earlier exploratory analysis of physicians and nurses.
+
 Clinicians relied on distinct clusters of information sources, including professional networks and authorities, academic publications, news and social media, and blogs and podcasts.
 
 Professional networks and academic literature were more strongly associated with adoption of practices later supported by evidence (e.g., high-flow oxygen). News and social media use was associated with higher adoption of practices that later showed limited or mixed evidence (e.g., ivermectin, PPE reuse). Greater decision-making autonomy was associated with lower adoption of PPE reuse and ivermectin and higher adoption of high-flow oxygen among physicians.

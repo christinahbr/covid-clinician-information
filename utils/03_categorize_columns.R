@@ -16,28 +16,33 @@ categorized_columns <- list(
 )
 
 # Function to categorize columns
+#
+# Column names are built directly (prefix + "1_" + item number) rather than
+# matched with a regex. An earlier version used the pattern
+# paste0("^(", prefix_pattern, ").*", suffix, "$"), which also matched
+# two-digit items ending in the same digit (for example, suffix "1" matched
+# both a1_1 and a1_11, and suffix "5" matched both a1_5 and a1_15). As a
+# result, three of the four subscales included the wrong items and item 15
+# was counted twice.
 categorize_columns <- function(data_frame, categories, include_a = TRUE, include_b = TRUE, include_c = TRUE) {
-  # Initialize an empty list to store categorized columns
-  categorized_columns <- list()
-  
-  # Determine which prefixes to include
-  prefixes <- c()
-  if (include_a) prefixes <- c(prefixes, "a")
-  if (include_b) prefixes <- c(prefixes, "b")
-  if (include_c) prefixes <- c(prefixes, "c")
-  
-  # Create a pattern for the prefixes followed by '1_'
-  prefix_pattern <- paste(paste0(prefixes, "1_"), collapse = "|")
-  
-  for (category in names(categories)) {
-    categorized_columns[[category]] <- c()  # Initialize the category in the list
-    for (suffix in categories[[category]]) {
-      pattern <- paste0("^(", prefix_pattern, ").*", suffix, "$")
-      matching_columns <- grep(pattern, names(data_frame), value = TRUE)
-      categorized_columns[[category]] <- c(categorized_columns[[category]], matching_columns)
+  prefixes <- c("a", "b", "c")[c(include_a, include_b, include_c)]
+  stopifnot(length(prefixes) > 0)
+
+  lapply(categories, function(items) {
+    # One column per prefix per item; items c("3", "4") with prefixes
+    # c("a", "c") become a1_3, a1_4, c1_3, c1_4.
+    cols <- character(0)
+    for (prefix in prefixes) {
+      cols <- c(cols, paste0(prefix, "1_", items))
     }
-  }
-  return(categorized_columns)
+
+    missing <- setdiff(cols, names(data_frame))
+    if (length(missing) > 0) {
+      stop("categorize_columns(): columns not found in data: ",
+           paste(missing, collapse = ", "), call. = FALSE)
+    }
+    cols
+  })
 }
 
 # Function to calculate averages of specified columns and save them with new column names
