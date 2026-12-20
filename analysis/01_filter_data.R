@@ -3,7 +3,7 @@ library(dplyr)
 library(haven)
 library(readxl)
 
-source(file.path("code", "utils", "file_paths.R"))
+source(file.path("utils", "file_paths.R"))
 
 raw_data <- readRDS(DATA_PATH_STATUS)
 

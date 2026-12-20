@@ -1,4 +1,4 @@
-source(file.path("code", "utils", "load_packages.R"))
+source(file.path("utils", "load_packages.R"))
 
 # Function to get column names within a specified range
 get_column_names <- function(data, start_col, end_col) {

@@ -5,7 +5,7 @@
 # Handle Variables
 
 # Source helper functions
-source(file.path("code", "utils", "load_packages.R"))
+source(file.path("utils", "load_packages.R"))
 
 packages <- c(
   "broom",  
@@ -27,9 +27,9 @@ packages <- c(
 )
 load_packages(packages)
 
-source(file.path("code", "utils", "grab_columns.R"))
-source(file.path("code", "utils", "07_logistic_model_helpers.R"))
-source(file.path("code", "utils", "07_load_logistic_data.R"))
+source(file.path("utils", "grab_columns.R"))
+source(file.path("utils", "07_logistic_model_helpers.R"))
+source(file.path("utils", "07_load_logistic_data.R"))
 
 
 # PPE Reuse ------------------------------------------------------
@@ -218,7 +218,7 @@ iv_or_table <- present_or_kable(iv_or_data, "Adjusted Odds Ratios (all)")
 ## Basic
 models <- list(ppe_result, hfo_result, iv_result)
 titles <- c("Decisions to Reuse PPE", "Decisions to Suggest or Order High-Flow Oxygen", "Decisions to Suggest or Prescribe Ivermectin")
-filenames <- c("plots/ppe_odds.png", "plots/hfo_odds.png", "plots/iv_odds.png")
+filenames <- c("results/ppe_odds.png", "results/hfo_odds.png", "results/iv_odds.png")
 plots <- purrr::map2(models, titles, ~plot_forest(.x, term_label_lookup, .y))
 plots
 # purrr::walk2(plots, filenames, ~ggsave(.y, plot = .x, width = 12, height = 4))
@@ -229,9 +229,9 @@ plots
 ppe_plot <- plot_signif_forest_pretty(ppe_result, term_label_lookup, NULL, show_legend = FALSE, nudge_x_text = 0.2)  # set to TRUE if combining plots
 hfo_plot <- plot_signif_forest_pretty(hfo_result, term_label_lookup, NULL, show_legend = FALSE, nudge_x_text = 0.2) # set to FALSE if combining plots
 iv_plot  <- plot_signif_forest_pretty(iv_result,  term_label_lookup, NULL, show_legend = FALSE, nudge_x_text = 0.2) # set to FALSE if combining plots
-# ggsave("plots/ppe_plot.png", plot = ppe_plot, width = 8, height = 4, units = "in")
-# ggsave("plots/hfo_plot.png", plot = hfo_plot, width = 8, height = 2.5, units = "in")
-# ggsave("plots/iv_plot.png", plot = iv_plot, width = 8, height = 4, units = "in")
+# ggsave("results/ppe_plot.png", plot = ppe_plot, width = 8, height = 4, units = "in")
+# ggsave("results/hfo_plot.png", plot = hfo_plot, width = 8, height = 2.5, units = "in")
+# ggsave("results/iv_plot.png", plot = iv_plot, width = 8, height = 4, units = "in")
 
 canonical_order <- c(
   "Female (vs. Male)",
@@ -288,9 +288,9 @@ iv_plot_all  <- plot_signif_forest_pretty(
 ) + theme(axis.text.y = element_blank(), plot.caption = element_blank())
 iv_plot_all
 
-# ggsave("plots/ppe_plot_all.png", plot = ppe_plot_all, width = 7, height = 5, units = "in")
-# ggsave("plots/hfo_plot_all.png", plot = hfo_plot_all, width = 7, height = 5, units = "in")
-# ggsave("plots/iv_plot_all.png", plot = iv_plot_all, width = 7, height = 5, units = "in")
+# ggsave("results/ppe_plot_all.png", plot = ppe_plot_all, width = 7, height = 5, units = "in")
+# ggsave("results/hfo_plot_all.png", plot = hfo_plot_all, width = 7, height = 5, units = "in")
+# ggsave("results/iv_plot_all.png", plot = iv_plot_all, width = 7, height = 5, units = "in")
 
 # 1) three-panel figure (no caption)
 combined <- (ppe_plot_all | hfo_plot_all | iv_plot_all) +
@@ -320,4 +320,4 @@ final <- (ppe_plot_all | hfo_plot_all | iv_plot_all) +
 
 final
 
-# ggsave("plots/forest.png", final, width = 10.5, height = 4.5)
+# ggsave("results/forest.png", final, width = 10.5, height = 4.5)

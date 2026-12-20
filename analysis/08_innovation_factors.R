@@ -8,7 +8,7 @@
 # =========================================================
 
 # Source helper functions
-source(file.path("code", "utils", "load_packages.R"))
+source(file.path("utils", "load_packages.R"))
 
 packages <- c(
   "broom", "forcats", "dplyr", "tidyr", "ggplot2", "stringr", 
@@ -28,9 +28,9 @@ load_packages(packages)
 # Turn on showtext
 showtext_auto()
 
-source(file.path("code", "utils", "07_load_logistic_data.R"))
-source(file.path("code", "utils", "07_logistic_model_helpers.R"))
-source(file.path("code", "utils", "load_custom_fonts.R"))
+source(file.path("utils", "07_load_logistic_data.R"))
+source(file.path("utils", "07_logistic_model_helpers.R"))
+source(file.path("utils", "load_custom_fonts.R"))
 
 # Define all columns and their groups
 all_columns <- tibble(
@@ -279,7 +279,7 @@ reason_order <- c(
 
 all_summary$pretty_label <- factor(all_summary$pretty_label, levels = reason_order)
 
-source(file.path("code", "utils", "05_mean_bar_plots.R"))
+source(file.path("utils", "05_mean_bar_plots.R"))
 
 # helper to pull star asterisks out of pval_sig
 extract_stars <- function(s) {
@@ -379,7 +379,7 @@ clinician_justifications <- plot_bars(
 
 clinician_justifications
 
-# ggsave("plots/justifications_for_adoption.png", p_reasons, width = 9, height = 7.3)
+# ggsave("results/justifications_for_adoption.png", p_reasons, width = 9, height = 7.3)
 
 
 # Plot heatmap
@@ -434,7 +434,7 @@ reason_percentage_heatmap
 
 # # Save as PNG (background is white by default, but you can specify)
 # ggsave(
-#   "plots/reason_percentage_heatmap.png",
+#   "results/reason_percentage_heatmap.png",
 #   plot = reason_percentage_heatmap,
 #   width = 4.5, height = 3, #   width = 7.5, height = 4.5,
 #   # units = "in",

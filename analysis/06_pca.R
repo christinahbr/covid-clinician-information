@@ -1,8 +1,8 @@
 # Source helper functions
-source(file.path("code", "utils", "load_packages.R"))
-source(file.path("code", "utils", "grab_columns.R"))
-source(file.path("code", "utils", "06_pca_plot_functions.R"))
-source(file.path("code", "utils", "06_format_columns_PCA.R"))
+source(file.path("utils", "load_packages.R"))
+source(file.path("utils", "grab_columns.R"))
+source(file.path("utils", "06_pca_plot_functions.R"))
+source(file.path("utils", "06_format_columns_PCA.R"))
 
 getOption("repos")
 options(repos = c(CRAN = "https://cran.rand.org"))
@@ -184,7 +184,7 @@ heatmap_html <- plot_heatmap_custom(loadings_tidy, title = NULL, r = .2, s = 0.6
 heatmap_html
 
 # ggsave(
-#   "plots/heatmap_rotated.png",
+#   "results/heatmap_rotated.png",
 #   plot = heatmap_rotated,
 #   width = 7, height = 7,
 #   units = "in",

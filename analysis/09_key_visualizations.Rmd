@@ -38,7 +38,7 @@ options(knitr.graphics.error = FALSE)
 # Table One
 
 ```{r include = FALSE}
-source(file.path("code", "preliminary analyses", "04_table_one.R"))
+source(file.path("analysis", "04_table_one.R"))
 ```
 
 ```{r echo = FALSE}
@@ -48,7 +48,7 @@ table_one
 # Distributions of Information Source Use and Quality  {.tabset}
 
 ```{r include = FALSE}
-source(file.path("code", "preliminary analyses", "05_eda.R"))
+source(file.path("analysis", "05_eda.R"))
 ```
 
 ## Overall
@@ -89,7 +89,7 @@ org_attitudes_by_provtype
 ```
 
 ```{r include = FALSE}
-source(file.path("code", "preliminary analyses", "06_pca.R"))
+source(file.path("analysis", "06_pca.R"))
 ```
 
 # Principal Component Analysis  {.tabset}
@@ -116,8 +116,8 @@ We relied on four dimensions, corresponding to: (1) professional networks (e.g.,
 
 ```{r heatmap, echo=FALSE, out.width="80%", fig.align='center'}
 
-knitr::include_graphics(normalizePath(here("plots", "heatmap_rotated.png")))
-# knitr::include_graphics(here("plots", "heatmap_rotated.png"))
+knitr::include_graphics(normalizePath(here("results", "heatmap_rotated.png")))
+# knitr::include_graphics(here("results", "heatmap_rotated.png"))
 
 # heatmap_html
 ```
@@ -129,7 +129,7 @@ knitr::include_graphics(normalizePath(here("plots", "heatmap_rotated.png")))
 Number and percentage of clinicians who adopted each innovation, shown overall and by provider type (nurses vs. physicians). Results are presented for all clinicians and for the subset with decision-making discretion for each innovation.
 
 ```{r echo = FALSE, width = 6, height = 5}
-source(file.path("code", "utils", "05_adoption_table.R"))
+source(file.path("utils", "05_adoption_table.R"))
 
 adoption_table_pretty %>%
   gt() %>%
@@ -161,7 +161,7 @@ Clinician ratings of information use and perceived reliability across source cat
 
 ```{r, echo = FALSE, out.width="120%", fig.align='center'}
 
-knitr::include_graphics(here("plots", "usage_and_quality.png"))
+knitr::include_graphics(here("results", "usage_and_quality.png"))
 # usage_and_quality
 ```
 
@@ -171,8 +171,8 @@ Venn diagram showing the number and percentage of clinicians with discretion in 
 
 ```{r echo = FALSE, out.width="60%", fig.align='center'}
 
-# source(file.path("code", "utils", "05_venn_plots.R"))
-knitr::include_graphics(here("plots", "implementation_venn.png"))
+# source(file.path("utils", "05_venn_plots.R"))
+knitr::include_graphics(here("results", "implementation_venn.png"))
 
 ```
 
@@ -182,7 +182,7 @@ knitr::include_graphics(here("plots", "implementation_venn.png"))
 
 ```{r echo=FALSE, message=FALSE, warning=FALSE, results='hide'}
 # Run the logistic regression script silently
-source(file.path("code", "preliminary analyses", "07_logistic_models.R"))
+source(file.path("analysis", "07_logistic_models.R"))
 ```
 
 ```{r echo = FALSE}
@@ -217,19 +217,19 @@ Forest plot showing adjusted odds ratios (aORs) and 95% confidence intervals for
 
 ```{r fig.forest, echo=FALSE, out.width='120%', fig.align='center'}
 # final
-knitr::include_graphics(here("plots", "forest.png"))
+knitr::include_graphics(here("results", "forest.png"))
 ```
 
 # Clinician-Reported Justifications for Implementing COVID-19 Innovations 
 
 ```{r, include = FALSE}
-source(file.path("code", "preliminary analyses", "08_innovation_factors.R"))
+source(file.path("analysis", "08_innovation_factors.R"))
 ```
 
 Bar chart illustrating the percentage of clinicians with decision-making flexibility who cited each factor as influencing their decision to implement the innovation, grouped by adopters versus non-adopters. Significant differences indicate that adopters were more likely to cite the justification than non-adopters, with the exception that “Evidence from medical literature” was more commonly cited by those who did not suggest or prescribe ivermectin (76%) compared with those who did (59%) Asterisks indicate statistically significant differences between groups after multiple comparison correction (*** p < 0.001, ** p < 0.01, * p < 0.05). 
 
 ```{r}
 # clinician_justifications
-# file.exists(file.path("plots", "justifications_for_adoption.png"))
-knitr::include_graphics(here("plots", "justifications_for_adoption.png"))
+# file.exists(file.path("results", "justifications_for_adoption.png"))
+knitr::include_graphics(here("results", "justifications_for_adoption.png"))
 ```

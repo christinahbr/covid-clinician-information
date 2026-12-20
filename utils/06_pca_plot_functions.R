@@ -1,4 +1,4 @@
-source(file.path("code", "utils", "load_custom_fonts.R"))
+source(file.path("utils", "load_custom_fonts.R"))
 
 # Define palette
 palette <- c("#FF7F7F", "#7FB3FF", "#7FFF7F", "#FFB37F", "#FFD700",

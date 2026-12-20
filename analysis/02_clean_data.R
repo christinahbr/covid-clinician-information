@@ -1,5 +1,5 @@
 # Load necessary packages and functions
-utils_path <- file.path("code", "utils")
+utils_path <- file.path("utils")
 source(file.path(utils_path, "file_paths.R"))
 source(file.path(utils_path, "load_packages.R"))
 source(file.path(utils_path, "grab_columns.R"))

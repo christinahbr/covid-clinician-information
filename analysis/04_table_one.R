@@ -1,6 +1,6 @@
 # Source helper functions
-source(file.path("code", "utils", "load_packages.R"))
-source(file.path("code", "utils", "04_var_utils.R"))
+source(file.path("utils", "load_packages.R"))
+source(file.path("utils", "04_var_utils.R"))
 packages = c(
   "dplyr",
   "tableone",

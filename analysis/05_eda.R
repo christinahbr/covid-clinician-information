@@ -3,8 +3,8 @@
 # =========================================================
 
 # Source helper functions
-source(file.path("code", "utils", "load_packages.R"))
-source(file.path("code", "utils", "grab_columns.R"))
+source(file.path("utils", "load_packages.R"))
+source(file.path("utils", "grab_columns.R"))
 
 # Load clean data
 survey_results <- readRDS(file.path("data", "clean_data.rds"))
@@ -41,7 +41,7 @@ info_source_items <- list(a_vars, b_vars, c_vars)
 # Correlations overview
 # =========================================================
 
-source(file.path("code", "utils", "05_calc_correlations.R"))
+source(file.path("utils", "05_calc_correlations.R"))
 print(corr_long)
 print(summary_corr)
 
@@ -63,7 +63,7 @@ cat(fmt_pool(res_ac, "A vs C"), "\n")
 # Information source use/quality distributions
 # =========================================================
 
-source(file.path("code", "utils", "05_distribution_plots.R"))
+source(file.path("utils", "05_distribution_plots.R"))
 
 overview_plots <- lapply(info_source_items, function(vars) {
   overview_subsets(
@@ -97,7 +97,7 @@ provtype_plots
 # Plots frequency tables item by item
 # =========================================================
 
-# source(file.path("code", "utils", "05_frequency_tables.R"))
+# source(file.path("utils", "05_frequency_tables.R"))
 # 
 # frequency_tables <- lapply(info_source_items, function(vars) {
 #   plot_frequencies(
@@ -163,7 +163,7 @@ org_attitudes_by_provtype
 # =========================================================
 
 # Plot # of clinicians adopting innovations
-source(file.path("code", "utils", "05_adoption_table.R"))
+source(file.path("utils", "05_adoption_table.R"))
 
 adoption_table_pretty
 
@@ -173,7 +173,7 @@ adoption_table_pretty
 # =========================================================
 
 # Plot overlap in implementation of innovations
-source(file.path("code", "utils", "05_venn_plots.R"))
+source(file.path("utils", "05_venn_plots.R"))
 
 implementation_venn
 
@@ -184,7 +184,7 @@ implementation_venn
 # Implementation use/quality mean bar plots
 # =========================================================
 
-source(file.path("code", "utils", "05_mean_bar_plots.R"))
+source(file.path("utils", "05_mean_bar_plots.R"))
 
 
 # 1. Define subscale order
@@ -321,4 +321,4 @@ usage_and_quality <- plot_bars(
 )
 usage_and_quality
 
-# ggsave("plots/usage_and_quality.png", usage_and_quality, width = 11, height = 3.8)
+# ggsave("results/usage_and_quality.png", usage_and_quality, width = 11, height = 3.8)

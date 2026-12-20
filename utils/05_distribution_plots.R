@@ -1,5 +1,5 @@
 # === LOADS & SETUP ============================================================
-source(file.path("code", "utils", "load_packages.R"))
+source(file.path("utils", "load_packages.R"))
 
 packages <- c(
   "ggplot2","dplyr","tidyr","forcats","rlang","purrr","labelled",

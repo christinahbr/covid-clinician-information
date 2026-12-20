@@ -1,6 +1,6 @@
 # Helpers for 07_logistic_models.R
 
-source(file.path("code", "utils", "load_custom_fonts.R"))
+source(file.path("utils", "load_custom_fonts.R"))
 
 # Predictor lists
 

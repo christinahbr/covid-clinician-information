@@ -55,65 +55,46 @@ After cloning the repository and installing required packages, run the scripts s
 
 ## Required Packages
 
-All analyses were conducted in R (≥ 4.2). The following R packages are required to run the full pipeline:
+All analyses were conducted in R (≥ 4.2). The scripts load the following packages, and `utils/load_packages.R` installs any that are missing.
 
 ### Data manipulation and tidying
 ```
-tidyverse
-janitor
+tidyverse  dplyr  tidyr  tibble  purrr  stringr  forcats  rlang  data.table  labelled
 ```
 
 ### Statistical analysis
 ```
-psych        # PCA, factor analysis, reliability
-stats        # Base statistical models (glm, PCA utilities)
-broom        # Tidying model outputs
-car          # Model utilities
-survey       # Survey-related helpers (if applicable to extensions)
+psych        # PCA with varimax rotation
+missMDA      # imputation before PCA
+broom  broom.mixed  emmeans  effectsize  mediation
+tableone  gtsummary   # descriptive tables
 ```
 
 ### Visualization
 ```
-ggplot2
-patchwork
-ggrepel
-scales
-viridis
+ggplot2  ggrepel  ggtext  ggh4x  ggsignif  ggVennDiagram  patchwork  scales  RColorBrewer  showtext  sf
 ```
 
 ### Tables and reporting
 ```
-gtsummary
-gt
-flextable
-officer
-kableExtra
+gt  flextable  officer  kableExtra  knitr  rmarkdown
 ```
 
 ### File I/O
 ```
-readxl
-writexl
-haven
-here
-```
-
-### Utility / helpers
-```
-forcats
-stringr
-purrr
+haven  readr  readxl  openxlsx  here
 ```
 
 You can install all required packages with:
 
 ```
 install.packages(c(
-  "tidyverse", "janitor", "psych", "broom", "car", "survey",
-  "ggplot2", "patchwork", "ggrepel", "scales", "viridis",
-  "gtsummary", "gt", "flextable", "officer", "kableExtra",
-  "readxl", "writexl", "haven", "here",
-  "forcats", "stringr", "purrr"
+  "tidyverse", "dplyr", "tidyr", "tibble", "purrr", "stringr", "forcats", "rlang",
+  "data.table", "labelled", "psych", "missMDA", "broom", "broom.mixed", "emmeans",
+  "effectsize", "mediation", "tableone", "gtsummary", "ggplot2", "ggrepel", "ggtext",
+  "ggh4x", "ggsignif", "ggVennDiagram", "patchwork", "scales", "RColorBrewer",
+  "showtext", "sf", "gt", "flextable", "officer", "kableExtra", "knitr", "rmarkdown",
+  "haven", "readr", "readxl", "openxlsx", "here"
 ))
 ```
 

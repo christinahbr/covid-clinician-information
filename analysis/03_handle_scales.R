@@ -1,5 +1,5 @@
 # Source helper functions
-source(file.path("code", "utils", "load_packages.R"))
+source(file.path("utils", "load_packages.R"))
 
 packages = c(
   "dplyr",
@@ -8,8 +8,8 @@ packages = c(
 )
 
 load_packages(packages)
-source(file.path("code", "utils", "grab_columns.R"))
-source(file.path("code", "utils", "03_categorize_columns.R"))
+source(file.path("utils", "grab_columns.R"))
+source(file.path("utils", "03_categorize_columns.R"))
 
 # Load clean data
 survey_results <- readRDS(file.path("data", "clean_data.rds"))
@@ -24,7 +24,7 @@ temp_data_frame <- survey_results %>%
 count_values_in_columns(temp_data_frame, info_quality)
 
 # Count item- and subscale-level responses to perceived quality items
-source(file.path("code", "utils", "03_count_quality_items.R"))
+source(file.path("utils", "03_count_quality_items.R"))
 
 # List of all unique combinations
 combinations <- expand.grid(include_a = c(TRUE, FALSE),

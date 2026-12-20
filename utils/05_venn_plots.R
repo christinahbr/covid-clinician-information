@@ -153,7 +153,7 @@ implementation_venn <- base_clean +
 
 implementation_venn
 
-# ggsave("plots/implementation_venn.png", implementation_venn, width = 6, height = 5, dpi = 300)
+# ggsave("results/implementation_venn.png", implementation_venn, width = 6, height = 5, dpi = 300)
 
 
 # # Count reasons cited for each innovation

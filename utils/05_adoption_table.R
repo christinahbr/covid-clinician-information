@@ -115,11 +115,11 @@ ft <- ft %>%
   align(align = "center", part = "all")
 
 # --- Define output path ---
-# If you have a "plots" subfolder in your working directory:
-output_path <- file.path("plots", "innovation_adoption_table.docx")
+# If you have a "results" subfolder in your working directory:
+output_path <- file.path("results", "innovation_adoption_table.docx")
 
 # Or, if using here():
-# output_path <- here::here("plots", "innovation_adoption_table.docx")
+# output_path <- here::here("results", "innovation_adoption_table.docx")
 
 # --- Save to Word ---
 read_docx() %>%
