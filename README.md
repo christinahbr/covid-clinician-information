@@ -7,7 +7,7 @@ During the early COVID-19 pandemic, emergency clinicians had to make high-stakes
 ## Research questions
 
 * Where did ED clinicians get their information early in the pandemic?
-* Were some information sources linked to safer or more evidence-aligned decisions than others?
+* Was reliance on particular information sources associated with adopting practices supported by later evidence?
 
 ## Key findings
 
